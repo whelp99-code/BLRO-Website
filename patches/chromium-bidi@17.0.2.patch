@@ -1,0 +1,13 @@
+diff --git a/out/Default/gen/src/protocol-parser/protocol-parser.js b/out/Default/gen/src/protocol-parser/protocol-parser.js
+index 44f04b44f28b792e356e0fafbf9f58efcba408dc..9535f2893fee669d3a9a05981f0d979da27259de 100644
+--- a/out/Default/gen/src/protocol-parser/protocol-parser.js
++++ b/out/Default/gen/src/protocol-parser/protocol-parser.js
+@@ -30,7 +30,7 @@ export function parseObject(obj, schema) {
+     if (parseResult.success) {
+         return parseResult.data;
+     }
+-    const errorMessage = parseResult.error.errors
++    const errorMessage = parseResult.error.issues
+         .map((e) => `${e.message} in ` +
+         `${e.path.map((p) => JSON.stringify(p)).join('/')}.`)
+         .join(' ');

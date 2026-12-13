@@ -16,15 +16,32 @@ As of 2026-07-13, `pnpm audit --prod` reports one moderate advisory: [GHSA-qx2v-
 
 This moderate advisory does not weaken the blocking high/critical release threshold.
 
-## Accepted high advisory with no published patch
+## Retired braces advisory exception
 
-As of 2026-10-06, `pnpm audit` reports [GHSA-vfj7-8cjw-p6xm](https://github.com/advisories/GHSA-vfj7-8cjw-p6xm) on `braces@3.0.3`. npm `latest` is still `3.0.3` (published 2024-05-21). The advisory's patched range, `>=3.0.4`, is not a published release, so it cannot be overridden.
+On 2026-12-10, the official GitHub record for [GHSA-vfj7-8cjw-p6xm](https://github.com/advisories/GHSA-vfj7-8cjw-p6xm) showed withdrawal on 2026-10-23. The complete current `pnpm audit --json` report no longer contains this advisory. Its `auditIgnoreGhsa` entry has been removed, as required by the stale-exception check in `scripts/audit-high.mjs`.
 
-- Path: `eslint-config-next` → `@next/eslint-plugin-next` → `fast-glob` → `micromatch` → `braces`, and `react-doctor` → `deslop-js` → `fast-glob` → `micromatch` → `braces`. Both parents are devDependencies.
-- Exposure: stack exhaustion while expanding a deeply nested brace pattern. Lint and `react-doctor` run on the developer or CI machine. The static site and the lead worker do not import `braces`. `pnpm audit --prod` does not report this advisory.
-- Decision: keep the documented `auditIgnoreGhsa` entry until a real release exists. Do not pretend `3.0.4` is installable.
-- Owner: BLRO Website Maintainer.
-- Review date: 2026-11-06.
-- Removal condition: publish and lock `braces >=3.0.4`, or drop both dependents, then delete the register entry. `pnpm audit:high` fails if the entry expires or the advisory disappears while the entry remains.
+`braces@3.0.3` remains installed; npm still has no `3.0.4` release. No dependency version, review date, trust policy, or high/critical threshold was changed. The fresh audit still exits 1 with 11 high and 3 critical findings, so this cleanup is not release acceptance.
 
-The same review overrode published fixes for the other high and critical findings: `source-map-js@1.2.2`, `proxy-addr@2.0.8`, and `compression@1.8.2`.
+The earlier exception state and audit findings are documented in [the December 10 dependency review](docs/automation/qa/dependency-review-2026-12-10.md). All registered supply-chain exceptions have subsequently been retired through the technical evidence below.
+
+## Retired semver trust exception
+
+On 2026-12-10, a fresh frozen installation of the generated dependency graph passed all 1,219 supply-chain checks with `trustPolicy: no-downgrade`, `minimumReleaseAge: 1440`, and no semver exclusion. The graph selects `semver@6.3.2`, whose published provenance and declared parent ranges were checked. The semver exception was removed without renewing a review date.
+
+The whole generated lockfile also refreshes three transitive development-tool patches: `legacy-javascript@0.0.4`, `react-doctor@0.9.23` and `oxlint-plugin-react-doctor@0.9.23`. Direct dependency declarations and semver 7 remain unchanged. Source assessment and candidate-generation evidence are in [the supported dependency path](docs/automation/qa/upstream-trust-path-2026-12-10.md). Installation acceptance does not establish passing content approvals, policy, tests or public build.
+
+## Retired TypeScript resolver trust exception
+
+The scoped resolver override selects `eslint-import-resolver-typescript@4.4.6`. This deliberately exceeds Next's declared resolver 3 range and is covered by a real integration test using the shipped ESLint configuration. Valid project aliases resolve, missing modules are rejected, and a broken fixture alias makes the positive case fail. Restoring the copied tsconfig byte for byte makes both cases pass again.
+
+Fresh and canonical frozen installations passed all 1,215 supply-chain checks with no trust exclusions. The exception register is empty. `trustPolicy: no-downgrade`, `minimumReleaseAge: 1440`, the allowed-build list and lint rules remain intact; no review date was renewed. The generated graph updates only the resolver dependency family and peer contexts while preserving direct dependency versions.
+
+Exact graph scope, mutation proof, installation logs, helper limitations and acceptance results are recorded in [the resolver remediation evidence](docs/automation/qa/resolver-remediation-2026-12-10.md). Removing trust exceptions does not establish passing public-content approval or a clean high/critical audit.
+
+## Scoped zod override for lighthouse BiDi
+
+On 2026-12-13, the only remaining high advisory was [GHSA-mrhx-c7xc-m3w5](https://github.com/advisories/GHSA-mrhx-c7xc-m3w5) on `zod@3.25.76` through `lighthouse@13.4.0 > puppeteer-core@25.8.0 > chromium-bidi@17.0.2`. npm has no zod 3 release after 3.25.76. The first patched release is `zod@4.6.6`.
+
+`lighthouse@13.6.0` and `13.8.0` officially pull `chromium-bidi@157.0.8090-0`, which depends on `zod@^4.6.5`. That BiDi release and every later chromium-bidi release checked (157 through 161) have no trusted-publisher attestations, while `chromium-bidi@17.0.2` does. `pnpm install` rejects them with `ERR_PNPM_TRUST_DOWNGRADE`. The trust policy was not lowered, and no audit exception was added.
+
+A later check of `@lhci/cli@0.17.0` plus `lighthouse@13.8.0`, including a narrow override to `chromium-bidi@160.0.8195-40`, failed the same way: none of the 306 releases from 157 through 161 have trusted-publisher attestations. The lock keeps `chromium-bidi@17.0.2` and selects `zod@4.6.7` only on the `chromium-bidi>zod` edge. `zod@4.6.7` is already the direct dependency and still provides the default and named `z` export that BiDi 17 imports. A load of the installed BiDi protocol parser parsed an empty result and a `session.status` command. Zod 4 names parse failures `issues`, while chromium-bidi 17.0.2 reads `errors`. That mismatch turned an invalid navigate payload into `TypeError` instead of `InvalidArgumentException`. `patchedDependencies` applies `patches/chromium-bidi@17.0.2.patch`, which changes that one property read. The package version and trust evidence stay `chromium-bidi@17.0.2`. This is not a lighthouse or puppeteer major bump, and it does not by itself accept a release.
