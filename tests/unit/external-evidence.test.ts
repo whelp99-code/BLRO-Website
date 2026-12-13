@@ -9,7 +9,7 @@ import {
   validateExternalEvidence,
 } from "@/lib/external-evidence"
 
-const approvalDate = new Date("2026-08-18T00:00:00.000Z")
+const approvalDate = new Date("2026-12-13T00:00:00.000Z")
 
 describe("external evidence publication boundary", () => {
   it("publishes featured Korea cases plus the remaining official index", () => {
@@ -22,13 +22,17 @@ describe("external evidence publication boundary", () => {
     expect(SANGFOR_KOREA_CASES.filter((item) => item.customer === "시큐아이")).toHaveLength(1)
   })
 
-  it("publishes only percentage figures that appear in official source pages", () => {
-    const factsWithPercent = SANGFOR_KOREA_CASES.filter((item) => item.fact.includes("%"))
-    expect(factsWithPercent.map((item) => [item.customer, item.fact])).toEqual([
-      ["조선일보", "물리 서버 9대를 HCI로 전환. 원문 기준 구매비용 40% 절감"],
-      ["대상", "본사·베트남·태국 법인 생산관리 정보를 동기화. 원문 기준 비용 65% 절감"],
-      ["LS산전", "본사·베트남·중국 등 해외 법인 ERP 전송. 원문 기준 회선 비용 50% 절감"],
-    ])
+  it("keeps all three customer cases without publishing percentage claims outside the approved scope", () => {
+    const customers = SANGFOR_KOREA_CASES.map((item) => item.customer)
+    expect(customers).toEqual(expect.arrayContaining(["조선일보", "대상", "LS산전"]))
+    expect(SANGFOR_KOREA_CASES.filter((item) => /[%％]|퍼센트/u.test(item.fact))).toEqual([])
+  })
+
+  it("accepts the approved records on the review day but not the following day", () => {
+    const registry = EXTERNAL_EVIDENCE_APPROVAL_REGISTRY
+    expect(validateExternalEvidence(SANGFOR_KOREA_CASES, registry, new Date("2027-03-13T23:59:59Z"))).toHaveLength(20)
+    expect(() => validateExternalEvidence(SANGFOR_KOREA_CASES, registry, new Date("2027-03-14T00:00:00Z")))
+      .toThrow("no active approval")
   })
 
   it("rejects a public claim changed after its approval digest", () => {
@@ -43,18 +47,18 @@ describe("external evidence publication boundary", () => {
     const overdueRegistry = {
       approvals: EXTERNAL_EVIDENCE_APPROVAL_REGISTRY.approvals.map((approval) => ({
         ...approval,
-        reviewAt: "2026-08-17",
+        reviewAt: "2026-12-14",
       })),
     }
 
-    expect(() => validateExternalEvidence(SANGFOR_KOREA_CASES, overdueRegistry, approvalDate)).toThrow("no active approval")
+    expect(() => validateExternalEvidence(SANGFOR_KOREA_CASES, overdueRegistry, new Date("2026-12-15T00:00:00Z"))).toThrow("no active approval")
   })
 
   it("rejects an expired approval independently of its review date", () => {
     const expiredRegistry = {
       approvals: EXTERNAL_EVIDENCE_APPROVAL_REGISTRY.approvals.map((approval) => ({
         ...approval,
-        expiresAt: "2026-08-17",
+        expiresAt: "2026-12-12",
       })),
     }
 

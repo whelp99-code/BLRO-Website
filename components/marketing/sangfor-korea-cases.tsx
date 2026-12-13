@@ -15,11 +15,11 @@ export function SangforKoreaCases() {
     <section aria-labelledby="sangfor-cases-heading" className="external-cases">
       <div className="external-cases__heading">
         <div>
-          <p className="external-cases__label">국내 구축 경험</p>
-          <Heading id="sangfor-cases-heading" level={3}>상포코리아 시절 국내 구축 경험</Heading>
+          <p className="external-cases__label">제조사 공개 자료</p>
+          <Heading id="sangfor-cases-heading" level={2}>Sangfor가 공개한 국내 사례</Heading>
         </div>
         <Text>
-          박재민이 상포코리아 지사장 시절 수행한 국내 구축 경험입니다. 사실관계와 제품 설명은 Sangfor 공식 원문을 따릅니다. 현재 BLRO 법인의 수행 계약과 구분할 때는 <span className="blro-nowrap">당시 상포코리아에서 수행</span>한 구축 경험으로 보시면 됩니다.
+          Sangfor 공식 자료에서 국내 고객의 도입 사례를 정리했습니다. 각 사례의 구성과 도입 범위는 연결된 원문에서 확인할 수 있습니다.
         </Text>
       </div>
       <ol className="external-cases__featured">
@@ -29,7 +29,7 @@ export function SangforKoreaCases() {
               <span className="external-cases__chip">{item.productTag}</span>
               <Heading level={3}>{item.customer}</Heading>
               <p>{item.fact}</p>
-              <a href={item.sourceUrl} rel="noreferrer" target="_blank">
+              <a aria-label={`${item.customer} 공식 원문 (새 창)`} href={item.sourceUrl} rel="noreferrer" target="_blank">
                 공식 원문 <span aria-hidden="true">↗</span>
               </a>
             </article>

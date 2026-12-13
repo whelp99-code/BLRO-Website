@@ -494,7 +494,7 @@
   font: var(--type-control);
 }
 
-.external-cases__filter:hover {
+.external-cases__filter:not(.external-cases__filter--active):hover {
   color: var(--color-ink);
   border-color: var(--color-brand-strong);
 }

@@ -2,11 +2,8 @@
 
 import { useMemo, useState } from "react"
 import { Heading } from "@/components/content/typography"
-import {
-  SANGFOR_CASE_FILTERS,
-  type ExternalCaseEvidence,
-  type SangforCaseFilter,
-} from "@/lib/external-evidence"
+import type { ExternalCaseEvidence } from "@/lib/external-evidence"
+import { SANGFOR_CASE_FILTERS, type SangforCaseFilter } from "@/lib/sangfor-case-filters"
 
 export type SangforKoreaCaseIndexProps = {
   readonly cases: readonly ExternalCaseEvidence[]
@@ -22,7 +19,7 @@ export function SangforKoreaCaseIndex({ cases }: SangforKoreaCaseIndexProps) {
   return (
     <div className="external-cases__index">
       <div className="external-cases__index-heading">
-        <Heading level={3}>국내 구축 경험 목록</Heading>
+        <Heading level={3}>국내 사례 목록</Heading>
         <div className="external-cases__filters" role="group" aria-label="제품군 필터">
           {SANGFOR_CASE_FILTERS.map((filter) => (
             <button
@@ -48,7 +45,7 @@ export function SangforKoreaCaseIndex({ cases }: SangforKoreaCaseIndexProps) {
               <span className="external-cases__chip">{item.productTag}</span>
               <Heading level={3}>{item.customer}</Heading>
               <p>{item.fact}</p>
-              <a href={item.sourceUrl} rel="noreferrer" target="_blank">
+                <a aria-label={`${item.customer} 공식 원문 (새 창)`} href={item.sourceUrl} rel="noreferrer" target="_blank">
                 공식 원문 <span aria-hidden="true">↗</span>
               </a>
             </article>

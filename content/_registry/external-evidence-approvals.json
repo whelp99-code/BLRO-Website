@@ -5,14 +5,15 @@
       "evidenceId": "sangfor-korea-secui-hci",
       "approverRole": "site-owner",
       "source": "user-directed-official-source-review",
-      "approvedAt": "2026-08-18",
+      "approvedAt": "2026-12-13",
       "publicScopes": ["website:public:ko"],
       "evidenceRefs": [
         "docs/sangfor-korea-case-evidence.md",
-        "https://www.sangfor.com/kr/success-stories/hci-gogaeg-salye-secui"
+        "https://www.sangfor.com/kr/success-stories/hci-gogaeg-salye-secui",
+        "docs/automation/review-20261213/owner-decision.md"
       ],
-      "contentSha256": "55b97144d4b267985747a715cafa562ec07f42af4dc5dcdf3de7a63bcee0e12f",
-      "reviewAt": "2026-11-18",
+      "contentSha256": "7b482bae9a910396c9c2a3a487f7a0e718b1da0148a5f3a07aefc5ec899cdca7",
+      "reviewAt": "2027-03-13",
       "expiresAt": "2027-08-18"
     },
     {
@@ -20,14 +21,15 @@
       "evidenceId": "sangfor-korea-lotte-vdi",
       "approverRole": "site-owner",
       "source": "user-directed-official-source-review",
-      "approvedAt": "2026-08-18",
+      "approvedAt": "2026-12-13",
       "publicScopes": ["website:public:ko"],
       "evidenceRefs": [
         "docs/sangfor-korea-case-evidence.md",
-        "https://www.sangfor.com/kr/success-stories/vdi-losdegeonseol"
+        "https://www.sangfor.com/kr/success-stories/vdi-losdegeonseol",
+        "docs/automation/review-20261213/owner-decision.md"
       ],
-      "contentSha256": "dc875418f2a393efaf77afd3f5148ebd1f8eaea464bfe4ae3c55c69e6fca974e",
-      "reviewAt": "2026-11-18",
+      "contentSha256": "7da80db4f49a12f5a8a581dfdea9dcd0bf8f5e6924f0ef440b945f3d1af70097",
+      "reviewAt": "2027-03-13",
       "expiresAt": "2027-08-18"
     },
     {
@@ -35,14 +37,15 @@
       "evidenceId": "sangfor-korea-lg-hh-sdwan",
       "approverRole": "site-owner",
       "source": "user-directed-official-source-review",
-      "approvedAt": "2026-08-18",
+      "approvedAt": "2026-12-13",
       "publicScopes": ["website:public:ko"],
       "evidenceRefs": [
         "docs/sangfor-korea-case-evidence.md",
-        "https://www.sangfor.com/kr/success-stories/sd-wan-lgsaenghwalgeongang-guchug"
+        "https://www.sangfor.com/kr/success-stories/sd-wan-lgsaenghwalgeongang-guchug",
+        "docs/automation/review-20261213/owner-decision.md"
       ],
-      "contentSha256": "ed7d9c72b24369df0859bd51964b89fea25af39591ffbc6b9a967f0148f4c741",
-      "reviewAt": "2026-11-18",
+      "contentSha256": "822e1cee377e912e32e211dbc3bdb901f13f67350f7245ca3bfe0217b6f2652e",
+      "reviewAt": "2027-03-13",
       "expiresAt": "2027-08-18"
     },
     {
@@ -50,14 +53,15 @@
       "evidenceId": "sangfor-korea-chosun-hci",
       "approverRole": "site-owner",
       "source": "user-directed-official-source-review",
-      "approvedAt": "2026-08-18",
+      "approvedAt": "2026-12-13",
       "publicScopes": ["website:public:ko"],
       "evidenceRefs": [
         "docs/sangfor-korea-case-evidence.md",
-        "https://www.sangfor.com/kr/success-stories/hci-seobeo-tonghab-gasanghwa-gogaeg-salye-joseonilbo"
+        "https://www.sangfor.com/kr/success-stories/hci-seobeo-tonghab-gasanghwa-gogaeg-salye-joseonilbo",
+        "docs/automation/review-20261213/owner-decision.md"
       ],
-      "contentSha256": "3c2c67cd46c8115fa7270884c6aa358cb2bf27258ec05d41bc166a0ad8187248",
-      "reviewAt": "2026-11-18",
+      "contentSha256": "3a735bb5e55121d490e9e32b7ed10c23ecacb1769b4fc3516ce2fa179cfad9dd",
+      "reviewAt": "2027-03-13",
       "expiresAt": "2027-08-18"
     },
     {
@@ -65,14 +69,15 @@
       "evidenceId": "sangfor-korea-gamechosun-hci",
       "approverRole": "site-owner",
       "source": "user-directed-official-source-review",
-      "approvedAt": "2026-08-18",
+      "approvedAt": "2026-12-13",
       "publicScopes": ["website:public:ko"],
       "evidenceRefs": [
         "docs/sangfor-korea-case-evidence.md",
-        "https://www.sangfor.com/kr/success-stories/hci-seobeo-tonghab-gasanghwa-gogaeg-salye-geimjoseon"
+        "https://www.sangfor.com/kr/success-stories/hci-seobeo-tonghab-gasanghwa-gogaeg-salye-geimjoseon",
+        "docs/automation/review-20261213/owner-decision.md"
       ],
-      "contentSha256": "5149841eae72e843369473bb6ad4e692bece9e9a94db26c05ff191705ce1e3bd",
-      "reviewAt": "2026-11-18",
+      "contentSha256": "754bf33e33579fb75fb29ca2ea48314f78d6f291bb445de4662532cdfc59b5e4",
+      "reviewAt": "2027-03-13",
       "expiresAt": "2027-08-18"
     },
     {
@@ -80,14 +85,15 @@
       "evidenceId": "sangfor-korea-medici-hci",
       "approverRole": "site-owner",
       "source": "user-directed-official-source-review",
-      "approvedAt": "2026-08-18",
+      "approvedAt": "2026-12-13",
       "publicScopes": ["website:public:ko"],
       "evidenceRefs": [
         "docs/sangfor-korea-case-evidence.md",
-        "https://www.sangfor.com/kr/success-stories/hci-gogaegsalye"
+        "https://www.sangfor.com/kr/success-stories/hci-gogaegsalye",
+        "docs/automation/review-20261213/owner-decision.md"
       ],
-      "contentSha256": "9a6f83e6b8ff558138925e40fa057181f1e52b872e798546eccb4344f69b1e69",
-      "reviewAt": "2026-11-18",
+      "contentSha256": "2385f4dd5dfd918eb3c80b7ad4fe9f376fdd29c8fb6e927c77822069d09743ec",
+      "reviewAt": "2027-03-13",
       "expiresAt": "2027-08-18"
     },
     {
@@ -95,14 +101,15 @@
       "evidenceId": "sangfor-korea-kv-materials-hci",
       "approverRole": "site-owner",
       "source": "user-directed-official-source-review",
-      "approvedAt": "2026-08-18",
+      "approvedAt": "2026-12-13",
       "publicScopes": ["website:public:ko"],
       "evidenceRefs": [
         "docs/sangfor-korea-case-evidence.md",
-        "https://www.sangfor.com/kr/success-stories/hci-seobeo-tonghab-gasanghwa-gogaeg-salye-kv-materialsgu-samseongkoning"
+        "https://www.sangfor.com/kr/success-stories/hci-seobeo-tonghab-gasanghwa-gogaeg-salye-kv-materialsgu-samseongkoning",
+        "docs/automation/review-20261213/owner-decision.md"
       ],
-      "contentSha256": "477209a7d82a6746553516c18c80f959271d9a07fabbfa45498d096868e96e3e",
-      "reviewAt": "2026-11-18",
+      "contentSha256": "33363c6cb374926188c64c3bfb1a8a30f5508fcf5b4d2d6272a665d0c03880a6",
+      "reviewAt": "2027-03-13",
       "expiresAt": "2027-08-18"
     },
     {
@@ -110,14 +117,15 @@
       "evidenceId": "sangfor-korea-annotation-hci",
       "approverRole": "site-owner",
       "source": "user-directed-official-source-review",
-      "approvedAt": "2026-08-18",
+      "approvedAt": "2026-12-13",
       "publicScopes": ["website:public:ko"],
       "evidenceRefs": [
         "docs/sangfor-korea-case-evidence.md",
-        "https://www.sangfor.com/kr/success-stories/hci-gogaeg-salye-ai-aepeullikeisyeon-seobeo-gasanghwa-tonghab-unyeong-gwanli"
+        "https://www.sangfor.com/kr/success-stories/hci-gogaeg-salye-ai-aepeullikeisyeon-seobeo-gasanghwa-tonghab-unyeong-gwanli",
+        "docs/automation/review-20261213/owner-decision.md"
       ],
-      "contentSha256": "888cec1f021616bd5852349c25fb585a74f7741bbebfc1ec3b26f877dfad7628",
-      "reviewAt": "2026-11-18",
+      "contentSha256": "6d1bddb3c35b87e9b166e2bf66c20e865ef98ac730609b7e2550c4d3226b5c12",
+      "reviewAt": "2027-03-13",
       "expiresAt": "2027-08-18"
     },
     {
@@ -125,14 +133,15 @@
       "evidenceId": "sangfor-korea-hanshin-hci",
       "approverRole": "site-owner",
       "source": "user-directed-official-source-review",
-      "approvedAt": "2026-08-18",
+      "approvedAt": "2026-12-13",
       "publicScopes": ["website:public:ko"],
       "evidenceRefs": [
         "docs/sangfor-korea-case-evidence.md",
-        "https://www.sangfor.com/kr/success-stories/hanshin-university"
+        "https://www.sangfor.com/kr/success-stories/hanshin-university",
+        "docs/automation/review-20261213/owner-decision.md"
       ],
-      "contentSha256": "49d31d7a35dc38fb2917d616c05001adbe900546d00c4e64f5b934ba7f4a1022",
-      "reviewAt": "2026-11-18",
+      "contentSha256": "b700cec3a0072d9fab77ab2ddf70df065f24af80236c1e27d8f639bb4d81ae73",
+      "reviewAt": "2027-03-13",
       "expiresAt": "2027-08-18"
     },
     {
@@ -140,14 +149,15 @@
       "evidenceId": "sangfor-korea-gs-vdi",
       "approverRole": "site-owner",
       "source": "user-directed-official-source-review",
-      "approvedAt": "2026-08-18",
+      "approvedAt": "2026-12-13",
       "publicScopes": ["website:public:ko"],
       "evidenceRefs": [
         "docs/sangfor-korea-case-evidence.md",
-        "https://www.sangfor.com/kr/success-stories/vdi-gogaeg-salye-gsgeonseol"
+        "https://www.sangfor.com/kr/success-stories/vdi-gogaeg-salye-gsgeonseol",
+        "docs/automation/review-20261213/owner-decision.md"
       ],
-      "contentSha256": "cb1fc6b2d9778b2d6f09c70c2c5c74b90e4cd6b4c760f82a6c6146031797082c",
-      "reviewAt": "2026-11-18",
+      "contentSha256": "15104c2c8a10024e8c9be4c6d30af978b36f53dbf403978585e86affed4791fd",
+      "reviewAt": "2027-03-13",
       "expiresAt": "2027-08-18"
     },
     {
@@ -155,14 +165,15 @@
       "evidenceId": "sangfor-korea-cj-vdi",
       "approverRole": "site-owner",
       "source": "user-directed-official-source-review",
-      "approvedAt": "2026-08-18",
+      "approvedAt": "2026-12-13",
       "publicScopes": ["website:public:ko"],
       "evidenceRefs": [
         "docs/sangfor-korea-case-evidence.md",
-        "https://www.sangfor.com/success-stories/cj-logistics"
+        "https://www.sangfor.com/success-stories/cj-logistics",
+        "docs/automation/review-20261213/owner-decision.md"
       ],
-      "contentSha256": "61d44eca4c1c7d0c4dd4bbaf0693db5556f567686e04dd460693ea0f00dc5a5a",
-      "reviewAt": "2026-11-18",
+      "contentSha256": "06c2e8d5fcea0e41232d38beac0bcf5e6fcb05004d0668f94625b3fc10c1ca33",
+      "reviewAt": "2027-03-13",
       "expiresAt": "2027-08-18"
     },
     {
@@ -170,14 +181,15 @@
       "evidenceId": "sangfor-korea-kensington-xddr",
       "approverRole": "site-owner",
       "source": "user-directed-official-source-review",
-      "approvedAt": "2026-08-18",
+      "approvedAt": "2026-12-13",
       "publicScopes": ["website:public:ko"],
       "evidenceRefs": [
         "docs/sangfor-korea-case-evidence.md",
-        "https://www.sangfor.com/kr/success-stories/ngaf-case-study-kensington-hotels-resorts"
+        "https://www.sangfor.com/kr/success-stories/ngaf-case-study-kensington-hotels-resorts",
+        "docs/automation/review-20261213/owner-decision.md"
       ],
-      "contentSha256": "6d4868d880e93e43a7b82ec2af0a3a94ca03e560910d8ba8356eb583333125a8",
-      "reviewAt": "2026-11-18",
+      "contentSha256": "b45ce1cdc122c1675702ba69447c0c82c449f55a8795755b93e93e9a8caff332",
+      "reviewAt": "2027-03-13",
       "expiresAt": "2027-08-18"
     },
     {
@@ -185,14 +197,15 @@
       "evidenceId": "sangfor-korea-unid-iam",
       "approverRole": "site-owner",
       "source": "user-directed-official-source-review",
-      "approvedAt": "2026-08-18",
+      "approvedAt": "2026-12-13",
       "publicScopes": ["website:public:ko"],
       "evidenceRefs": [
         "docs/sangfor-korea-case-evidence.md",
-        "https://www.sangfor.com/kr/success-stories/iam-gogaeg-salye-yunideu"
+        "https://www.sangfor.com/kr/success-stories/iam-gogaeg-salye-yunideu",
+        "docs/automation/review-20261213/owner-decision.md"
       ],
-      "contentSha256": "b1f7357b8e4ef287bcefb7d16ee1503288371f29f1874440109ea675850f1a72",
-      "reviewAt": "2026-11-18",
+      "contentSha256": "1d76640be36a50ff29cf2ea5303d239a72276d2f12a468d2673323bcefd070b5",
+      "reviewAt": "2027-03-13",
       "expiresAt": "2027-08-18"
     },
     {
@@ -200,14 +213,15 @@
       "evidenceId": "sangfor-korea-sk-iam",
       "approverRole": "site-owner",
       "source": "user-directed-official-source-review",
-      "approvedAt": "2026-08-18",
+      "approvedAt": "2026-12-13",
       "publicScopes": ["website:public:ko"],
       "evidenceRefs": [
         "docs/sangfor-korea-case-evidence.md",
-        "https://www.sangfor.com/kr/success-stories/iam-inteonesjeobgeunjeeo-skgeonseol"
+        "https://www.sangfor.com/kr/success-stories/iam-inteonesjeobgeunjeeo-skgeonseol",
+        "docs/automation/review-20261213/owner-decision.md"
       ],
-      "contentSha256": "dcf74368d8c9a461f359ee8a7ad55cc42b9540e07c1b0dac4548112f347007f0",
-      "reviewAt": "2026-11-18",
+      "contentSha256": "1febfb4adc88f2d9507f48e79a7e0b0b6357188f39915cc6dd8193bf7273fe96",
+      "reviewAt": "2027-03-13",
       "expiresAt": "2027-08-18"
     },
     {
@@ -215,14 +229,15 @@
       "evidenceId": "sangfor-korea-locknlock-ngaf",
       "approverRole": "site-owner",
       "source": "user-directed-official-source-review",
-      "approvedAt": "2026-08-18",
+      "approvedAt": "2026-12-13",
       "publicScopes": ["website:public:ko"],
       "evidenceRefs": [
         "docs/sangfor-korea-case-evidence.md",
-        "https://www.sangfor.com/kr/success-stories/ngaf-gogaeg-salye-rakaenrak"
+        "https://www.sangfor.com/kr/success-stories/ngaf-gogaeg-salye-lagaenlag",
+        "docs/automation/review-20261213/owner-decision.md"
       ],
-      "contentSha256": "830d9cd69bf74d4d531459881dd6c75fc4fbd1cc82475ca35b4a46fc65858c71",
-      "reviewAt": "2026-11-18",
+      "contentSha256": "8a6e7e495623cedb211c181d3c8697d35db5c9927c8c944fcd83638759b7d647",
+      "reviewAt": "2027-03-13",
       "expiresAt": "2027-08-18"
     },
     {
@@ -230,14 +245,15 @@
       "evidenceId": "sangfor-korea-zwcad-ngaf",
       "approverRole": "site-owner",
       "source": "user-directed-official-source-review",
-      "approvedAt": "2026-08-18",
+      "approvedAt": "2026-12-13",
       "publicScopes": ["website:public:ko"],
       "evidenceRefs": [
         "docs/sangfor-korea-case-evidence.md",
-        "https://www.sangfor.com/kr/success-stories/ngaf-gogaeg-salye-zwcad"
+        "https://www.sangfor.com/kr/success-stories/ngaf-gogaeg-salye-zwcad",
+        "docs/automation/review-20261213/owner-decision.md"
       ],
-      "contentSha256": "fd29fa640195216a26d4685a474b6a59ce32821a2bf31b374e2699c934425797",
-      "reviewAt": "2026-11-18",
+      "contentSha256": "d341c2558de811db76670b6dbe335242b910dc5e13aa8a1ca984650812d678e2",
+      "reviewAt": "2027-03-13",
       "expiresAt": "2027-08-18"
     },
     {
@@ -245,14 +261,15 @@
       "evidenceId": "sangfor-korea-geumgang-ngaf",
       "approverRole": "site-owner",
       "source": "user-directed-official-source-review",
-      "approvedAt": "2026-08-18",
+      "approvedAt": "2026-12-13",
       "publicScopes": ["website:public:ko"],
       "evidenceRefs": [
         "docs/sangfor-korea-case-evidence.md",
-        "https://www.sangfor.com/kr/success-stories/ngaf-gogaeg-salye-geumgangjonghabgeonseol"
+        "https://www.sangfor.com/kr/success-stories/ngaf-gogaeg-salye-geumgangjonghabgeonseol",
+        "docs/automation/review-20261213/owner-decision.md"
       ],
-      "contentSha256": "4f50e977b4ac98721d0f0ebe78be95060b732bf4840688e899121c743849c8d0",
-      "reviewAt": "2026-11-18",
+      "contentSha256": "fd214601125a45e264d4f81bd3e4c617c36557c3baf8ea9f7360f5c2d6eedf35",
+      "reviewAt": "2027-03-13",
       "expiresAt": "2027-08-18"
     },
     {
@@ -260,14 +277,15 @@
       "evidenceId": "sangfor-korea-daesang-wano",
       "approverRole": "site-owner",
       "source": "user-directed-official-source-review",
-      "approvedAt": "2026-08-18",
+      "approvedAt": "2026-12-13",
       "publicScopes": ["website:public:ko"],
       "evidenceRefs": [
         "docs/sangfor-korea-case-evidence.md",
-        "https://www.sangfor.com/kr/success-stories/wano-gogaeg-salye-daesang"
+        "https://www.sangfor.com/kr/success-stories/wano-gogaeg-salye-daesang",
+        "docs/automation/review-20261213/owner-decision.md"
       ],
-      "contentSha256": "3484d0de8300fa98f83d74b57c216e89012392c719b8a7f21c4d6bd4bb52045c",
-      "reviewAt": "2026-11-18",
+      "contentSha256": "348bcb1ec738dbfecf7901b303473eed44e9ecb3eb7aa845158fe8c38cdda857",
+      "reviewAt": "2027-03-13",
       "expiresAt": "2027-08-18"
     },
     {
@@ -275,14 +293,15 @@
       "evidenceId": "sangfor-korea-lsmetal-wano",
       "approverRole": "site-owner",
       "source": "user-directed-official-source-review",
-      "approvedAt": "2026-08-18",
+      "approvedAt": "2026-12-13",
       "publicScopes": ["website:public:ko"],
       "evidenceRefs": [
         "docs/sangfor-korea-case-evidence.md",
-        "https://www.sangfor.com/kr/success-stories/wano-gogaeg-salye-lsmetal"
+        "https://www.sangfor.com/kr/success-stories/wano-gogaeg-salye-lsmetal",
+        "docs/automation/review-20261213/owner-decision.md"
       ],
-      "contentSha256": "21589954664174b9eebbb23112cc627dcd5c7849d04ead224d0fd20be06bb233",
-      "reviewAt": "2026-11-18",
+      "contentSha256": "ea4cf785d69570687add0e551d248864a927eabd66ebf1f7a42d651edc3f98d0",
+      "reviewAt": "2027-03-13",
       "expiresAt": "2027-08-18"
     },
     {
@@ -290,14 +309,15 @@
       "evidenceId": "sangfor-korea-lsis-wano",
       "approverRole": "site-owner",
       "source": "user-directed-official-source-review",
-      "approvedAt": "2026-08-18",
+      "approvedAt": "2026-12-13",
       "publicScopes": ["website:public:ko"],
       "evidenceRefs": [
         "docs/sangfor-korea-case-evidence.md",
-        "https://www.sangfor.com/kr/success-stories/wano-gogaeg-salye-lssanjeon"
+        "https://www.sangfor.com/kr/success-stories/wano-gogaeg-salye-lssanjeon",
+        "docs/automation/review-20261213/owner-decision.md"
       ],
-      "contentSha256": "9a5b471efc38b74f5e2c8d10910abd987cf2401a64270442716d77812cc34174",
-      "reviewAt": "2026-11-18",
+      "contentSha256": "b9c60248fdab8ebb9b94dfa336616e0cb2b510ad49b8a4463610aaeb4f9d32bc",
+      "reviewAt": "2027-03-13",
       "expiresAt": "2027-08-18"
     }
   ]

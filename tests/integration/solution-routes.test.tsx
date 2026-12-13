@@ -3,6 +3,7 @@ import { describe, expect, it } from "vitest"
 import SolutionsPage from "@/app/solutions/page"
 import SolutionPage, { generateMetadata, generateStaticParams } from "@/app/solutions/[slug]/page"
 import SolutionNotFound from "@/app/solutions/[slug]/not-found"
+import { SANGFOR_KOREA_CASES } from "@/lib/external-evidence"
 import { formatSolutionCopy, SOLUTION_SLUGS } from "@/lib/solutions"
 
 describe("solution routes", () => {
@@ -19,6 +20,12 @@ describe("solution routes", () => {
       expect(markup).toContain(`/solutions/${slug}`)
     }
     expect(markup).not.toContain("manufacturing-hci-dr-template")
+  })
+
+  it("links each approved manufacturer case once from the public solutions page", async () => {
+    const markup = renderToStaticMarkup(await SolutionsPage())
+    const links = Array.from(markup.matchAll(/href="(https:\/\/www\.sangfor\.com\/(?:kr\/)?success-stories\/[^"]+)"/gu), (match) => match[1])
+    expect(links.sort()).toEqual(SANGFOR_KOREA_CASES.map((item) => item.sourceUrl).sort())
   })
 
   it("renders approved detail content and Service JSON-LD when a canonical slug is requested", async () => {

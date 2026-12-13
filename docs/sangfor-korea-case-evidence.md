@@ -1,55 +1,30 @@
-# Sangfor 한국 공개 사례 근거 장부
+# Sangfor 국내 공개 사례 근거 장부
 
-확인일: 2026-08-18
+확인일: 2026-12-13 · 다음 검토일: 2027-03-13 · 만료일: 2027-08-18
 
-- 공개 승인: `content/_registry/external-evidence-approvals.json`
-- 다음 검토일: 2026-11-18
-- 승인 만료일: 2027-08-18
-- 공개 문구 또는 출처가 바뀌면 digest를 다시 승인하기 전까지 빌드가 실패한다.
+[사이트 소유자 승인 범위](automation/review-20261213/owner-decision.md) · [원문 대조 및 제외 근거](automation/review-20261213/cases.md)
 
-## 공개 경계
+제조사 원문에 있는 사례만 소개한다. 고객명·제품명을 표시하되 개인 또는 BLRO의 계약 실적으로 귀속하지 않는다. 고객 로고·비용 절감률과 현행 운영 상태에 대한 단정은 포함하지 않는다. 고객·문구·출처·확인일을 바꾸면 새 검토가 필요하다.
 
-- 이 문서는 Sangfor 공식 사이트에 제조사가 공개한 한국 사례만 정리한다.
-- 고객명과 한 줄 사실은 각 원문의 범위 안에서만 사용한다.
-- 박재민이 상포코리아 지사장 시절 수행한 국내 구축 경험으로 표기한다. 현재 BLRO 법인의 수행 계약과 구분할 때는 “당시 상포코리아에서 수행”이라고만 쓴다.
-- 수행을 부정하는 문장, BLRO 수행 아님, 성과 보증 부정 문구는 쓰지 않는다.
-- 원문에 없는 절감률·성과 수치는 홈페이지에 옮기지 않는다.
-- 삼성전자 인도네시아는 한국 사례로 넣지 않는다.
-- 한신대 사례는 시큐아이와 별도 원문으로 유지한다.
-
-## 대표 사례
-
-| 고객 | 제품 | 원문에서 옮긴 사실 | 원문 |
+| 고객 | 제품 | 승인 문구 | 원문 |
 | --- | --- | --- | --- |
-| 시큐아이 | HCI | 보안 통합운영 센터, 서버·스토리지·네트워크 통합, NFV 가상 방화벽 | [HCI 고객 사례 — SECUI](https://www.sangfor.com/kr/success-stories/hci-gogaeg-salye-secui) |
-| 롯데건설 | VDI | HCI 기반 aDesk, 플랜트 3D(E3D·SP3D), GPU, 2차인증, 반출통제 | [VDI 고객 사례 — 롯데건설](https://www.sangfor.com/kr/success-stories/vdi-losdegeonseol) |
-| LG생활건강 | SD-WAN | SD-WAN(SIER), 600개 이상 카운터, 400개 이상 지점, VPN, LTE 백업, 중앙 관리 | [SD-WAN LG생활건강 구축](https://www.sangfor.com/kr/success-stories/sd-wan-lgsaenghwalgeongang-guchug) |
-
-## 추가 국내 사례
-
-| 고객 | 제품 | 원문에서 옮긴 사실 | 원문 |
-| --- | --- | --- | --- |
-| 조선일보 | HCI | 물리 서버 9대 → HCI, 원문 구매비용 40% 절감 | [HCI 고객 사례 — 조선일보](https://www.sangfor.com/kr/success-stories/hci-seobeo-tonghab-gasanghwa-gogaeg-salye-joseonilbo) |
-| 게임조선 | HCI | 다원화된 게임 서비스 서버 All in One 통합 | [HCI 고객 사례 — 게임조선](https://www.sangfor.com/kr/success-stories/hci-seobeo-tonghab-gasanghwa-gogaeg-salye-geimjoseon) |
-| 메디치이앤에스 | HCI | VMware VM 마이그레이션(VtoV) | [HCI 고객사례](https://www.sangfor.com/kr/success-stories/hci-gogaegsalye) |
-| KV Materials | HCI | 구 삼성코닝, SAP ERP/MES 베어메탈 → 프라이빗 클라우드 | [HCI 고객 사례 — KV MATERIALS](https://www.sangfor.com/kr/success-stories/hci-seobeo-tonghab-gasanghwa-gogaeg-salye-kv-materialsgu-samseongkoning) |
-| 어노테이션 AI | HCI | AI 서버 6대와 GPU 통합 | [HCI 고객 사례 — 어노테이션 AI](https://www.sangfor.com/kr/success-stories/hci-gogaeg-salye-ai-aepeullikeisyeon-seobeo-gasanghwa-tonghab-unyeong-gwanli) |
-| 한신대 | HCI | Dell 서버 3대 PtoV | [한신대학교](https://www.sangfor.com/kr/success-stories/hanshin-university) |
-| GS건설 | VDI | 분양사무실 Thin Client | [VDI 고객 사례 — GS건설](https://www.sangfor.com/kr/success-stories/vdi-gogaeg-salye-gsgeonseol) |
-| CJ대한통운 | VDI | HCI 기반 aDesk | [CJ Logistics](https://www.sangfor.com/success-stories/cj-logistics) |
-| 켄싱턴 | XDDR | NGAF+IAG+Endpoint Secure | [NGAF CASE STUDY — Kensington](https://www.sangfor.com/kr/success-stories/ngaf-case-study-kensington-hotels-resorts) |
-| 유니드 | IAM | IAM 인터넷 접근 관리 | [IAM 고객 사례 — 유니드](https://www.sangfor.com/kr/success-stories/iam-gogaeg-salye-yunideu) |
-| SK건설 | IAM | IAM 인터넷접근제어 | [IAM 인터넷접근제어 — SK건설](https://www.sangfor.com/kr/success-stories/iam-inteonesjeobgeunjeeo-skgeonseol) |
-| 락앤락 | NGAF | NGAF 차세대 방화벽 | [NGAF 고객 사례 — 락앤락](https://www.sangfor.com/kr/success-stories/ngaf-gogaeg-salye-rakaenrak) |
-| ZWCAD | NGAF | NGAF 차세대 방화벽 | [NGAF 고객 사례 — ZWCAD](https://www.sangfor.com/kr/success-stories/ngaf-gogaeg-salye-zwcad) |
-| 금강종합건설 | NGAF+IAG | NGAF와 IAG를 함께 구축 | [NGAF 고객 사례 — 금강종합건설](https://www.sangfor.com/kr/success-stories/ngaf-gogaeg-salye-geumgangjonghabgeonseol) |
-| 대상 | WANO | 원문 비용 65% 절감 | [WANO 고객 사례 — 대상](https://www.sangfor.com/kr/success-stories/wano-gogaeg-salye-daesang) |
-| LS메탈 | WANO | WANO 광역망 최적화 | [WANO 고객 사례 — LS메탈](https://www.sangfor.com/kr/success-stories/wano-gogaeg-salye-lsmetal) |
-| LS산전 | WANO | 원문 회선 비용 50% 절감 | [WANO 고객 사례 — LS산전](https://www.sangfor.com/kr/success-stories/wano-gogaeg-salye-lssanjeon) |
-
-## 제외한 주장
-
-- 원문에 없는 절감률·성능 수치
-- 고객 로고 또는 현재 운영 상태가 공개 당시와 동일하다는 주장
-- 삼성전자 인도네시아를 한국 레퍼런스로 쓰는 문장
-- 한신대와 시큐아이 사례를 한 건으로 합치는 문장
+| 어노테이션 AI | HCI | AI 애플리케이션 서버 6대와 GPU 자원을 HCI로 통합 관리 | [Sangfor HCI 고객 사례 — 어노테이션 AI](https://www.sangfor.com/kr/success-stories/hci-gogaeg-salye-ai-aepeullikeisyeon-seobeo-gasanghwa-tonghab-unyeong-gwanli) |
+| 조선일보 | HCI | 물리 서버 9대를 HCI로 이전 | [Sangfor HCI 고객 사례 — 조선일보](https://www.sangfor.com/kr/success-stories/hci-seobeo-tonghab-gasanghwa-gogaeg-salye-joseonilbo) |
+| CJ대한통운 | VDI | HCI 기반 aDesk로 가상 데스크톱 접근을 관리 | [Sangfor VDI 고객 사례 — CJ Logistics](https://www.sangfor.com/success-stories/cj-logistics) |
+| 대상 | WANO | 본사와 베트남·태국 법인 간 생산관리 정보 동기화에 기존 VPN망을 활용 | [Sangfor WANO 고객 사례 — 대상](https://www.sangfor.com/kr/success-stories/wano-gogaeg-salye-daesang) |
+| 게임조선 | HCI | 여러 게임 서비스 서버를 HCI로 통합 관리 | [Sangfor HCI 고객 사례 — 게임조선](https://www.sangfor.com/kr/success-stories/hci-seobeo-tonghab-gasanghwa-gogaeg-salye-geimjoseon) |
+| 금강종합건설 | NGAF+IAG | NGAF와 IAG를 함께 사용해 네트워크와 내부 애플리케이션을 관리 | [Sangfor NGAF 고객 사례 — 금강종합건설](https://www.sangfor.com/kr/success-stories/ngaf-gogaeg-salye-geumgangjonghabgeonseol) |
+| GS건설 | VDI | 분양사무소에서 씬 클라이언트로 본사 가상 데스크톱 환경에 접속 | [Sangfor VDI 고객 사례 — GS건설](https://www.sangfor.com/kr/success-stories/vdi-gogaeg-salye-gsgeonseol) |
+| 한신대 | HCI | Dell 서버 3대와 HCI로 물리 환경을 가상화 | [Sangfor HCI 고객 사례 — 한신대학교](https://www.sangfor.com/kr/success-stories/hanshin-university) |
+| 켄싱턴 | XDDR | NGAF·IAG·ES를 연계한 XDDR 구성 | [Sangfor NGAF 고객 사례 — Kensington Hotels & Resorts](https://www.sangfor.com/kr/success-stories/ngaf-case-study-kensington-hotels-resorts) |
+| KV Materials | HCI | SAP ERP·MES 등을 운영하던 물리 환경을 HCI 기반 프라이빗 클라우드로 전환 | [Sangfor HCI 고객 사례 — KV MATERIALS(구. 삼성코닝)](https://www.sangfor.com/kr/success-stories/hci-seobeo-tonghab-gasanghwa-gogaeg-salye-kv-materialsgu-samseongkoning) |
+| LG생활건강 | SD-WAN | SIER로 VPN과 LTE 백업 회선을 구성하고 지점 네트워크를 중앙 관리 | [Sangfor SD-WAN 고객 사례 — LG생활건강](https://www.sangfor.com/kr/success-stories/sd-wan-lgsaenghwalgeongang-guchug) |
+| 락앤락 | NGAF | 한국과 중국의 네트워크 연결을 위한 VPN 구성 변경 | [Sangfor NGAF 고객 사례 — 락앤락](https://www.sangfor.com/kr/success-stories/ngaf-gogaeg-salye-lagaenlag) |
+| 롯데건설 | VDI | 플랜트 3D 업무에 HCI 기반 aDesk, GPU 공유, 2차 인증과 반출 통제 적용 | [Sangfor VDI 고객 사례 — 롯데건설](https://www.sangfor.com/kr/success-stories/vdi-losdegeonseol) |
+| LS산전 | WANO | 본사와 베트남·중국 등 해외 법인 간 ERP 전송 및 화상회의 경로 개선 | [Sangfor WANO 고객 사례 — LS산전](https://www.sangfor.com/kr/success-stories/wano-gogaeg-salye-lssanjeon) |
+| LS메탈 | WANO | 본사와 베트남 법인 간 데이터 전송에 WANO 적용 | [Sangfor WANO 고객 사례 — LS메탈](https://www.sangfor.com/kr/success-stories/wano-gogaeg-salye-lsmetal) |
+| 메디치이앤에스 | HCI | 교육 콘텐츠 서버 가상화와 기존 VMware 가상 머신 이전 지원 | [Sangfor HCI 고객 사례 — 메디치이앤에스](https://www.sangfor.com/kr/success-stories/hci-gogaegsalye) |
+| 시큐아이 | HCI | 보안 통합운영 센터의 인프라 통합과 NFV 기반 가상 방화벽 운영 지원 | [Sangfor HCI 고객 사례 — SECUI](https://www.sangfor.com/kr/success-stories/hci-gogaeg-salye-secui) |
+| SK건설 | IAM | 해외 현장의 인터넷 접근과 트래픽을 IAM으로 관리 | [Sangfor IAM 고객 사례 — SK건설](https://www.sangfor.com/kr/success-stories/iam-inteonesjeobgeunjeeo-skgeonseol) |
+| 유니드 | IAM | IAM으로 사용자별 인터넷 접근과 업무 트래픽을 관리 | [Sangfor IAM 고객 사례 — 유니드](https://www.sangfor.com/kr/success-stories/iam-gogaeg-salye-yunideu) |
+| ZWCAD | NGAF | 지더블유캐드코리아의 NGAF 기반 내부망과 서버 영역 분리 | [Sangfor NGAF 고객 사례 — ZWCAD](https://www.sangfor.com/kr/success-stories/ngaf-gogaeg-salye-zwcad) |
