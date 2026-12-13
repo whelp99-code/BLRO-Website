@@ -6,7 +6,7 @@ slug: sase-global-connectivity
 locale: ko
 status: approved
 publishedAt: 2026-07-01
-updatedAt: 2026-07-14
+updatedAt: 2026-12-13
 audience: [customer, partner, vendor]
 tags: [sase, sd-wan, global-connectivity]
 evidenceRefs: ["01_BLUEPRINT.md:33-42", "05_CONTENT_STRATEGY.md:72-84"]
@@ -19,12 +19,12 @@ relatedContent: ["insight:sase-sdwan-roles"]
 
 해외지사와 원격 사용자가 늘면서, 회선 품질은 통신사에, 보안 정책은 본사에, 애플리케이션 문제는 클라우드 팀에 분산된 환경을 다룹니다. 이때 SASE나 SD‑WAN을 도입해도 사용자 경험과 보안이 좋아지는지 판단하려면 회선이 아니라 업무 경로와 장애 책임부터 확인해야 합니다.
 
-Sangfor Secure SD‑WAN과 Athena SASE처럼 중앙 정책·경로 선택·제로트러스트 접근을 결합하는 방식은 검토 후보가 될 수 있습니다. 다만 지역별 인터넷 품질, SaaS·사내 애플리케이션 경로, 데이터 규정, 기존 MPLS·VPN 계약, 현지 지원 가능성을 확인하지 않으면 단일 플랫폼도 새로운 운영 사일로가 될 수 있습니다.
+대표 지점에서 SaaS와 사내 업무 시스템으로 접속해 경로별 지연과 접근 허용 여부를 함께 확인합니다. 회선 장애로 경로가 바뀌었을 때도 같은 사용자와 장치에 의도한 정책이 적용되는지 시험합니다. 현지 지원 시간과 장애 연락망은 지역별 계약을 기준으로 확인합니다.
 
 ## BLRO의 역할
 
 - 지점·사용자·SaaS·사내 애플리케이션의 실제 접속 경로와 품질 저하 지점을 측정합니다.
-- SASE, SD‑WAN, 기존 VPN·MPLS·방화벽의 역할을 구분하고 중복 통제를 제거합니다.
+- SASE 설계에서 SD-WAN의 경로 제어와 SSE의 접근 보안 역할을 나누고, 기존 VPN·MPLS·방화벽과 겹치는 부분을 검토합니다.
 - 신원·장치·애플리케이션별 접근 정책, 경로 전환 조건, 지역별 장애 연락·승인 책임을 설계합니다.
 - 대표 지점과 사용자 그룹으로 파일럿을 수행해 품질·정책·운영 절차를 검증한 뒤 전환 순서를 정합니다.
 

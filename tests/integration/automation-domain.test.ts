@@ -4,7 +4,7 @@ import { createHash, generateKeyPairSync } from "node:crypto"
 import { chmodSync, existsSync, mkdtempSync, readFileSync, rmSync, statSync, writeFileSync } from "node:fs"
 import { createServer } from "node:https"
 import { tmpdir } from "node:os"
-import { basename, join } from "node:path"
+import { basename, dirname, join } from "node:path"
 
 import { afterEach, describe, expect, it } from "vitest"
 
@@ -196,13 +196,24 @@ describe("automation domain", () => {
   })
 
   it("rejects executable draft text and reads overdue approvals without writing them", () => {
-    const before = createHash("sha256").update(readFileSync(REGISTRY)).digest("hex")
     const ctx = harness({})
-    const due = snapshotWithReviews(ctx.deps)
+    const registryPath = join(dirname(ctx.dbPath), "public-approvals.json")
+    const externalPath = join(dirname(ctx.dbPath), "external-evidence-approvals.json")
+    writeFileSync(registryPath, JSON.stringify({ approvals: [
+      { approvalId: "public-due", contentId: "service-due", reviewAt: "2026-11-01", expiresAt: "2027-07-14" },
+      { approvalId: "public-later", contentId: "service-later", reviewAt: "2027-01-20", expiresAt: "2027-07-18" },
+    ] }))
+    writeFileSync(externalPath, JSON.stringify({ approvals: [
+      { approvalId: "external-due", evidenceId: "case-due", reviewAt: "2026-11-18", expiresAt: "2027-08-18" },
+    ] }))
+    const hashes = () => [registryPath, externalPath, REGISTRY].map((path) => createHash("sha256").update(readFileSync(path)).digest("hex"))
+    const before = hashes()
+    const due = snapshotWithReviews({ ...ctx.deps, registryPath })
+    expect(due.reviewDue.map((item) => item.approvalId)).toEqual(["public-due", "external-due"])
     expect(due.reviewDue.some((item) => item.reviewAt === "2026-11-01" && item.registry === "public-approvals" && item.writable === false)).toBe(true)
     expect(due.reviewDue.some((item) => item.registry === "external-evidence" && item.writable === false)).toBe(true)
     expect(due.reviewDue.some((item) => item.reviewAt === "2027-01-20")).toBe(false)
-    expect(createHash("sha256").update(readFileSync(REGISTRY)).digest("hex")).toBe(before)
+    expect(hashes()).toEqual(before)
     expect(publicAddress("127.0.0.1")).toBe(false)
     expect(publicAddress("93.184.216.34")).toBe(true)
     expect(allowlistedHost("www.sangfor.com")).toBe(false)

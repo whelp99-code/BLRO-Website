@@ -19,7 +19,7 @@ afterEach(async () => {
 
 describe("content index", () => {
   it("indexes only deterministic approved and published real content", async () => {
-    const now = new Date("2026-08-22T00:00:00.000Z")
+    const now = new Date("2026-12-13T00:00:00.000Z")
 
     const [index, services, projects, insights] = await Promise.all([
       createContentIndex({ contentRoot: join(process.cwd(), "content"), now }),
@@ -80,6 +80,12 @@ describe("content index", () => {
     }
     const compiled = await compileContentBody(firstInsight)
     expect(compiled).toContain("function _createMdxContent")
+  })
+
+  it("does not backdate the revised corpus to the original publication date", async () => {
+    const now = new Date("2026-08-22T00:00:00.000Z")
+    await expect(createContentIndex({ contentRoot: join(process.cwd(), "content"), now }))
+      .rejects.toThrow("[approvalRefs]")
   })
 
   it("filters draft and archived records without leaking them", async () => {

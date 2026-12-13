@@ -6,12 +6,12 @@
       "claimId": "claim-service-hci-methodology",
       "locale": "ko",
       "approverRole": "planning-source-owner",
-      "source": "approved-planning-package",
-      "approvedAt": "2026-07-14",
+      "source": "docs/automation/review-20261213/owner-decision.md",
+      "approvedAt": "2026-12-13",
       "publicScopes": ["website:public:ko"],
       "evidenceRefs": ["01_BLUEPRINT.md:20-32", "05_CONTENT_STRATEGY.md:72-84"],
-      "contentSha256": "ac9b786e361e0a21c8d0019b0c82b713e612115fdf5a701c9f0c709c1229ca01",
-      "reviewAt": "2026-11-01",
+      "contentSha256": "a38ea3eae1de040fba3c1a44259c2b92cae1057d1b4b7f271a981edebb0334aa",
+      "reviewAt": "2027-03-13",
       "expiresAt": "2027-07-14"
     },
     {
@@ -20,12 +20,12 @@
       "claimId": "claim-service-vdi-methodology",
       "locale": "ko",
       "approverRole": "planning-source-owner",
-      "source": "approved-planning-package",
-      "approvedAt": "2026-07-14",
+      "source": "docs/automation/review-20261213/owner-decision.md",
+      "approvedAt": "2026-12-13",
       "publicScopes": ["website:public:ko"],
       "evidenceRefs": ["01_BLUEPRINT.md:20-32", "05_CONTENT_STRATEGY.md:72-84"],
-      "contentSha256": "9e519c2f3b65dd234453ed5e4523c3fbaa88fa61f25f8768b91b9708577383dd",
-      "reviewAt": "2026-11-01",
+      "contentSha256": "2bc93d38118f9f9619579684d404a7af735475efd0d1ab3b1bde11cfbe0ce1df",
+      "reviewAt": "2027-03-13",
       "expiresAt": "2027-07-14"
     },
     {
@@ -34,12 +34,16 @@
       "claimId": "claim-service-dr-methodology",
       "locale": "ko",
       "approverRole": "planning-source-owner",
-      "source": "approved-planning-package",
-      "approvedAt": "2026-07-14",
+      "source": "docs/automation/review-20261213/owner-decision.md",
+      "approvedAt": "2026-12-13",
       "publicScopes": ["website:public:ko"],
-      "evidenceRefs": ["01_BLUEPRINT.md:20-32", "05_CONTENT_STRATEGY.md:72-84"],
-      "contentSha256": "c491871a6c8a48519874e32f6ede2301223a96588b7c97e9598d91560fe3c842",
-      "reviewAt": "2026-11-01",
+      "evidenceRefs": [
+        "docs/automation/review-20261213/editorial.md:169-205",
+        "01_BLUEPRINT.md:20-32",
+        "05_CONTENT_STRATEGY.md:72-84"
+      ],
+      "contentSha256": "9dd2b5722cc5df25d28cbfe2f2a2f8b4ec66943c92b9d4ea62d7a6c855a49eb4",
+      "reviewAt": "2027-03-13",
       "expiresAt": "2027-07-14"
     },
     {
@@ -48,12 +52,12 @@
       "claimId": "claim-service-network-methodology",
       "locale": "ko",
       "approverRole": "planning-source-owner",
-      "source": "approved-planning-package",
-      "approvedAt": "2026-07-14",
+      "source": "docs/automation/review-20261213/owner-decision.md",
+      "approvedAt": "2026-12-13",
       "publicScopes": ["website:public:ko"],
       "evidenceRefs": ["01_BLUEPRINT.md:33-42", "05_CONTENT_STRATEGY.md:72-84"],
-      "contentSha256": "0ca2309c59bad8d3eb55fe6b5d4e2f307e82486ce1f717257e4c2574195aa608",
-      "reviewAt": "2026-11-01",
+      "contentSha256": "6951a4506a763ece083a5b07885497d98a2a1ed34507853ac89a9bec8523605a",
+      "reviewAt": "2027-03-13",
       "expiresAt": "2027-07-14"
     },
     {
@@ -62,12 +66,12 @@
       "claimId": "claim-service-sase-methodology",
       "locale": "ko",
       "approverRole": "planning-source-owner",
-      "source": "approved-planning-package",
-      "approvedAt": "2026-07-14",
+      "source": "docs/automation/review-20261213/owner-decision.md",
+      "approvedAt": "2026-12-13",
       "publicScopes": ["website:public:ko"],
       "evidenceRefs": ["01_BLUEPRINT.md:33-42", "05_CONTENT_STRATEGY.md:72-84"],
-      "contentSha256": "83685a904d9b9182f33994e14587b899850e2cf5393e73b98a60fbec642ed9b3",
-      "reviewAt": "2026-11-01",
+      "contentSha256": "1bc417dd13a590bf4f5f0d6e0db47a54fe1e167304aa48aae8d185f8adedfe9e",
+      "reviewAt": "2027-03-13",
       "expiresAt": "2027-07-14"
     },
     {
@@ -76,12 +80,12 @@
       "claimId": "claim-insight-hci-checklist",
       "locale": "ko",
       "approverRole": "planning-source-owner",
-      "source": "approved-planning-package",
-      "approvedAt": "2026-07-12",
+      "source": "docs/automation/review-20261213/owner-decision.md",
+      "approvedAt": "2026-12-13",
       "publicScopes": ["website:public:ko"],
       "evidenceRefs": ["05_CONTENT_STRATEGY.md:133-148"],
-      "contentSha256": "b06c27d98d96c9251ccd82c831cb0c230e6cfae6a74931804e25ab32b5e485d0",
-      "reviewAt": "2026-11-01",
+      "contentSha256": "064af07c7d4838133c64971be2c49ce60977ab2ec9c2e2fe2774bde38b850a90",
+      "reviewAt": "2027-03-13",
       "expiresAt": "2027-07-12"
     },
     {
@@ -90,12 +94,12 @@
       "claimId": "claim-insight-vdi-capacity",
       "locale": "ko",
       "approverRole": "planning-source-owner",
-      "source": "approved-planning-package",
-      "approvedAt": "2026-07-12",
+      "source": "docs/automation/review-20261213/owner-decision.md",
+      "approvedAt": "2026-12-13",
       "publicScopes": ["website:public:ko"],
       "evidenceRefs": ["05_CONTENT_STRATEGY.md:133-148"],
-      "contentSha256": "c440308027598bdf6f2ccf8c6889db3470a760208d6748bc402c2d7a79e4f1ae",
-      "reviewAt": "2026-11-01",
+      "contentSha256": "179a16204d5960cbce4846bb943d0ab5ab955e7c5403e0f20d9ef31d911fa4f0",
+      "reviewAt": "2027-03-13",
       "expiresAt": "2027-07-12"
     },
     {
@@ -104,12 +108,16 @@
       "claimId": "claim-insight-recovery-objectives",
       "locale": "ko",
       "approverRole": "planning-source-owner",
-      "source": "approved-planning-package",
-      "approvedAt": "2026-07-12",
+      "source": "docs/automation/review-20261213/owner-decision.md",
+      "approvedAt": "2026-12-13",
       "publicScopes": ["website:public:ko"],
-      "evidenceRefs": ["05_CONTENT_STRATEGY.md:133-148"],
-      "contentSha256": "531f887a3f547ae89d9e82804864332942fac4b4f8779bdf4deccdfc36d0a925",
-      "reviewAt": "2026-11-01",
+      "evidenceRefs": [
+        "05_CONTENT_STRATEGY.md:133-148",
+        "https://csrc.nist.gov/glossary/term/recovery_point_objective",
+        "https://csrc.nist.gov/glossary/term/recovery_time_objective"
+      ],
+      "contentSha256": "c1aeb53cc8d1fbe12148ca82df3af0a7d9b853bb3d7a918708a9dccf92565c5d",
+      "reviewAt": "2027-03-13",
       "expiresAt": "2027-07-12"
     },
     {
@@ -118,12 +126,12 @@
       "claimId": "claim-insight-secure-access",
       "locale": "ko",
       "approverRole": "planning-source-owner",
-      "source": "approved-planning-package",
-      "approvedAt": "2026-07-12",
+      "source": "docs/automation/review-20261213/owner-decision.md",
+      "approvedAt": "2026-12-13",
       "publicScopes": ["website:public:ko"],
       "evidenceRefs": ["05_CONTENT_STRATEGY.md:133-148"],
-      "contentSha256": "c6923d1d7f9a91a13b0e92e788b4dfbc6018c8e0ef8091ba248335bdc1c5f610",
-      "reviewAt": "2026-11-01",
+      "contentSha256": "e6b13b2d37a8b828f35175fe3cea9e9801c23c56a0713790c0008d7a804019aa",
+      "reviewAt": "2027-03-13",
       "expiresAt": "2027-07-12"
     },
     {
@@ -132,12 +140,15 @@
       "claimId": "claim-insight-sase-roles",
       "locale": "ko",
       "approverRole": "planning-source-owner",
-      "source": "approved-planning-package",
-      "approvedAt": "2026-07-12",
+      "source": "docs/automation/review-20261213/owner-decision.md",
+      "approvedAt": "2026-12-13",
       "publicScopes": ["website:public:ko"],
-      "evidenceRefs": ["05_CONTENT_STRATEGY.md:133-148"],
-      "contentSha256": "7f47fb309a9c7f915b3d2b4fe04f6bb94bae95d7dbda3ffcf5e74bb989949b4f",
-      "reviewAt": "2026-11-01",
+      "evidenceRefs": [
+        "05_CONTENT_STRATEGY.md:133-148",
+        "https://www.cisco.com/site/us/en/learn/topics/security/what-is-secure-access-service-edge-sase.html"
+      ],
+      "contentSha256": "b900274f4571a5347283eab27e8bfbd0d1ff853c5ac20d2dbeaf9b352f15b204",
+      "reviewAt": "2027-03-13",
       "expiresAt": "2027-07-12"
     },
     {
@@ -146,12 +157,12 @@
       "claimId": "claim-insight-security-consulting-baseline",
       "locale": "ko",
       "approverRole": "planning-source-owner",
-      "source": "approved-planning-package",
-      "approvedAt": "2026-07-14",
+      "source": "docs/automation/review-20261213/owner-decision.md",
+      "approvedAt": "2026-12-13",
       "publicScopes": ["website:public:ko"],
       "evidenceRefs": ["01_BLUEPRINT.md:33-42", "05_CONTENT_STRATEGY.md:49-63"],
-      "contentSha256": "d5b33a3d913a4a59980406dbea055be8f534f0edddf523a6a772710bd4736206",
-      "reviewAt": "2026-11-01",
+      "contentSha256": "b3e6a83a47df694a1e49f1dafac4856e569c8b5e69466dee2d3e519a5cf1a395",
+      "reviewAt": "2027-03-13",
       "expiresAt": "2027-07-14"
     },
     {
@@ -160,12 +171,12 @@
       "claimId": "claim-insight-infrastructure-consulting-baseline",
       "locale": "ko",
       "approverRole": "planning-source-owner",
-      "source": "approved-planning-package",
-      "approvedAt": "2026-07-14",
+      "source": "docs/automation/review-20261213/owner-decision.md",
+      "approvedAt": "2026-12-13",
       "publicScopes": ["website:public:ko"],
       "evidenceRefs": ["01_BLUEPRINT.md:20-32", "05_CONTENT_STRATEGY.md:49-63"],
-      "contentSha256": "d19dff575208738fff7b422be69514d4d1ba58ac67f2bfa68eb1dae5c2d121e1",
-      "reviewAt": "2026-11-01",
+      "contentSha256": "609b00836ff03698dd9a7e49fd6e0d7eae0c674ee9110cb713e69ebcee01df3d",
+      "reviewAt": "2027-03-13",
       "expiresAt": "2027-07-14"
     },
     {
@@ -174,12 +185,12 @@
       "claimId": "claim-insight-virtualization-hci-migration-guide",
       "locale": "ko",
       "approverRole": "planning-source-owner",
-      "source": "approved-planning-package",
-      "approvedAt": "2026-07-14",
+      "source": "docs/automation/review-20261213/owner-decision.md",
+      "approvedAt": "2026-12-13",
       "publicScopes": ["website:public:ko"],
       "evidenceRefs": ["01_BLUEPRINT.md:20-32", "05_CONTENT_STRATEGY.md:133-148"],
-      "contentSha256": "34f9e0954060fd5fd22b9ed198eb00656c1db33e6e895027df63840015587c10",
-      "reviewAt": "2026-11-01",
+      "contentSha256": "c102ff36ffd5ab444f4feca652e23f50f33e462de423a11bd2066e21d1fa9e0a",
+      "reviewAt": "2027-03-13",
       "expiresAt": "2027-07-14"
     },
     {
@@ -228,12 +239,15 @@
       "claimId": "claim-insight-faq-transition-consulting-editorial",
       "locale": "ko",
       "approverRole": "publication-approver",
-      "source": "user-explicit-publication-approval-2026-08-17-kst",
-      "approvedAt": "2026-08-17",
+      "source": "docs/automation/review-20261213/owner-decision.md",
+      "approvedAt": "2026-12-13",
       "publicScopes": ["website:public:ko"],
-      "evidenceRefs": ["internal-editorial:faq-transition-consulting:2026-08-16", "user-explicit-publication-approval:2026-08-17-kst"],
-      "contentSha256": "4ee7e2e819ee322766c8625c55d73a3be58d6cdf34e208cf6ea13c14ecf3fc18",
-      "reviewAt": "2026-11-17",
+      "evidenceRefs": [
+        "docs/automation/review-20261213/editorial.md:98-168",
+        "05_CONTENT_STRATEGY.md:49-63"
+      ],
+      "contentSha256": "3678b40ad8ddd0ee385beef410fa9a0124812a051533caedd6549b99fc65a43f",
+      "reviewAt": "2027-03-13",
       "expiresAt": "2027-08-17"
     },
     {
@@ -242,12 +256,15 @@
       "claimId": "claim-insight-consulting-methodology-operating-methodology",
       "locale": "ko",
       "approverRole": "publication-approver",
-      "source": "user-explicit-publication-approval-2026-08-17-kst",
-      "approvedAt": "2026-08-17",
+      "source": "docs/automation/review-20261213/owner-decision.md",
+      "approvedAt": "2026-12-13",
       "publicScopes": ["website:public:ko"],
-      "evidenceRefs": ["internal-operating-methodology:consulting-methodology-six-stage:2026-08-16", "user-explicit-publication-approval:2026-08-17-kst"],
-      "contentSha256": "8b2286811c474dc3e92d072e9e39b16f660345c579f01736130e306d1885b4a7",
-      "reviewAt": "2026-11-17",
+      "evidenceRefs": [
+        "docs/automation/review-20261213/editorial.md:28-97",
+        "05_CONTENT_STRATEGY.md:49-63"
+      ],
+      "contentSha256": "ee2f808dd6bdc2aefb5c59a5bb5fbc72be24751171bfae84f37287a5e9e795f4",
+      "reviewAt": "2027-03-13",
       "expiresAt": "2027-08-17"
     },
     {
@@ -256,17 +273,18 @@
       "claimId": "claim-insight-bedrock-web-search-external-access",
       "locale": "ko",
       "approverRole": "publication-approver",
-      "source": "user-explicit-publication-approval-2026-08-22-kst",
-      "approvedAt": "2026-08-22",
+      "source": "docs/automation/review-20261213/owner-decision.md",
+      "approvedAt": "2026-12-13",
       "publicScopes": ["website:public:ko"],
       "evidenceRefs": [
         "https://aws.amazon.com/about-aws/whats-new/2026/08/amazon-bedrock-web/",
         "https://aws.amazon.com/about-aws/whats-new/2026/08/amazon-bedrock-web-access-web-search/",
         "https://docs.aws.amazon.com/bedrock/latest/userguide/web-search.html",
-        "https://docs.aws.amazon.com/bedrock/latest/userguide/security-web-search.html"
+        "https://docs.aws.amazon.com/bedrock/latest/userguide/security-web-search.html",
+        "https://docs.aws.amazon.com/bedrock/latest/userguide/cross-region-inference.html"
       ],
-      "contentSha256": "1637bd2fa63aa9d95ebf7fd35c09d4b9085309d8065ee080173b201699cfe07e",
-      "reviewAt": "2026-11-22",
+      "contentSha256": "42dab5bf057b97b953a379f61daeaa9894762552efda11c31df5029fb409b00c",
+      "reviewAt": "2027-03-13",
       "expiresAt": "2027-08-22"
     },
     {
@@ -275,18 +293,19 @@
       "claimId": "claim-insight-iam-identity-center-account-access-optional",
       "locale": "ko",
       "approverRole": "publication-approver",
-      "source": "user-explicit-publication-approval-2026-08-22-kst",
-      "approvedAt": "2026-08-22",
+      "source": "docs/automation/review-20261213/owner-decision.md",
+      "approvedAt": "2026-12-13",
       "publicScopes": ["website:public:ko"],
       "evidenceRefs": [
         "https://aws.amazon.com/about-aws/whats-new/2026/08/aws-identity-center-accounts-optional/",
         "https://aws.amazon.com/about-aws/whats-new/2026/08/aws-iam-identity-center-supports-one-click-multi-region-option-new-organization-instances/",
         "https://docs.aws.amazon.com/singlesignon/latest/userguide/enable-identity-center.html",
         "https://docs.aws.amazon.com/singlesignon/latest/userguide/organization-instances-identity-center.html",
-        "https://docs.aws.amazon.com/singlesignon/latest/userguide/permissionsetsconcept.html"
+        "https://docs.aws.amazon.com/singlesignon/latest/userguide/permissionsetsconcept.html",
+        "https://docs.aws.amazon.com/singlesignon/latest/userguide/assignusers.html"
       ],
-      "contentSha256": "cb73cddea5badda33fed114fe70a53c1af6102b83c54a23fa324cdd74dbe2794",
-      "reviewAt": "2026-11-22",
+      "contentSha256": "56e3b4d7a6c10be15d4ac928913e2673b0711f10eaa73cc6ed1cb7bf0d0ace66",
+      "reviewAt": "2027-03-13",
       "expiresAt": "2027-08-22"
     },
     {
@@ -295,17 +314,18 @@
       "claimId": "claim-insight-aks-azure-files-identity-eit",
       "locale": "ko",
       "approverRole": "publication-approver",
-      "source": "user-explicit-publication-approval-2026-08-22-kst",
-      "approvedAt": "2026-08-22",
+      "source": "docs/automation/review-20261213/owner-decision.md",
+      "approvedAt": "2026-12-13",
       "publicScopes": ["website:public:ko"],
       "evidenceRefs": [
         "https://github.com/Azure/AKS/releases/tag/2026-08-07",
         "https://learn.microsoft.com/en-us/azure/aks/create-volume-azure-files",
         "https://learn.microsoft.com/en-us/azure/aks/create-volume-azure-files#use-workload-identity-to-access-azure-files-storage",
-        "https://learn.microsoft.com/en-us/azure/storage/files/encryption-in-transit-for-nfs-shares"
+        "https://learn.microsoft.com/en-us/azure/storage/files/files-encryption-in-transit",
+        "https://learn.microsoft.com/en-us/azure/storage/files/files-nfs-protocol"
       ],
-      "contentSha256": "32197a1a95a6d6d7d1ad3892998c1fee4c42b1b3a035e4dd156ee0701693ae1e",
-      "reviewAt": "2026-11-22",
+      "contentSha256": "19fce2936764d810d8ae417026b99417e1b02bd1f95dcaedf6014ee694c33517",
+      "reviewAt": "2027-03-13",
       "expiresAt": "2027-08-22"
     },
     {
@@ -314,17 +334,18 @@
       "claimId": "claim-insight-gcp-backup-vault-project-lien",
       "locale": "ko",
       "approverRole": "publication-approver",
-      "source": "user-explicit-publication-approval-2026-08-22-kst",
-      "approvedAt": "2026-08-22",
+      "source": "docs/automation/review-20261213/owner-decision.md",
+      "approvedAt": "2026-12-13",
       "publicScopes": ["website:public:ko"],
       "evidenceRefs": [
         "https://docs.cloud.google.com/backup-disaster-recovery/docs/release-notes",
         "https://docs.cloud.google.com/backup-disaster-recovery/docs/concepts/best-practices-cyber-resilience",
         "https://docs.cloud.google.com/backup-disaster-recovery/docs/cloud-console/backup-vault-create",
-        "https://docs.cloud.google.com/resource-manager/docs/project-liens"
+        "https://docs.cloud.google.com/resource-manager/docs/project-liens",
+        "https://docs.cloud.google.com/backup-disaster-recovery/docs/configuration/project-liens-multi-party-approval"
       ],
-      "contentSha256": "8c299946049be8713d0d4bb67bef72758523151138230298e33c7c907a410840",
-      "reviewAt": "2026-11-22",
+      "contentSha256": "0c98d56bcb82d2b5c0d09a6292baf3b62a9353614f7916ea5d3398744c37fecf",
+      "reviewAt": "2027-03-13",
       "expiresAt": "2027-08-22"
     },
     {
@@ -333,17 +354,18 @@
       "claimId": "claim-insight-cloudwatch-otel-promql-query-path",
       "locale": "ko",
       "approverRole": "publication-approver",
-      "source": "user-explicit-publication-approval-2026-08-22-kst",
-      "approvedAt": "2026-08-22",
+      "source": "docs/automation/review-20261213/owner-decision.md",
+      "approvedAt": "2026-12-13",
       "publicScopes": ["website:public:ko"],
       "evidenceRefs": [
         "https://aws.amazon.com/about-aws/whats-new/2026/06/amazon-cloudwatch-otel-metrics/",
         "https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch-PromQL-Querying.html",
         "https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch-OTLPEndpoint.html",
-        "https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch-OTelEnrichment.html"
+        "https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch-OTelEnrichment.html",
+        "https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/EnableResourceTagsOnTelemetry.html"
       ],
-      "contentSha256": "91c1e164458aa85fe31267cead9d9763db270255ffca2126fc469be87709b887",
-      "reviewAt": "2026-11-22",
+      "contentSha256": "697d60ad2af416f4356c6c46448e5020535b5554e6e4504aad91411d63d8b8e7",
+      "reviewAt": "2027-03-13",
       "expiresAt": "2027-08-22"
     }
   ]

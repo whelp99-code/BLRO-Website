@@ -6,10 +6,12 @@ slug: sase-sdwan-roles
 locale: ko
 status: approved
 publishedAt: 2026-07-02
-updatedAt: 2026-08-01
+updatedAt: 2026-12-13
 audience: [customer, partner, vendor]
 tags: [sase, sd-wan, branch-network]
-evidenceRefs: ["05_CONTENT_STRATEGY.md:133-148"]
+evidenceRefs:
+  - "05_CONTENT_STRATEGY.md:133-148"
+  - "https://www.cisco.com/site/us/en/learn/topics/security/what-is-secure-access-service-edge-sase.html"
 claimIds: [claim-insight-sase-roles]
 approvalRefs: [approval-insight-sase-roles]
 relatedContent: ["service:sase-global-connectivity"]
@@ -17,20 +19,18 @@ relatedContent: ["service:sase-global-connectivity"]
 
 ## 핵심 주장
 
-해외지사 연결은 SD-WAN의 경로·품질 제어와 SASE의 사용자·애플리케이션 접근 보안을 분리해 검토한 뒤 실제 트래픽 경로로 PoC를 설계합니다.
+SASE는 SD-WAN 같은 네트워크 기능과 클라우드 보안 기능군인 SSE를 함께 설계하는 아키텍처입니다. 해외지사에서는 회선이 바뀌어도 업무가 이어지고 같은 접근 정책이 적용되는지 확인합니다.
 
-근거와 결정: 승인된 콘텐츠 전략의 글로벌 연결 검토 기준을 근거로, 회선 품질·애플리케이션 위치·정책·운영 책임을 확인해 결합 범위와 검증 절차를 결정합니다.
+근거와 결정: Cisco의 SASE 구성 설명을 바탕으로 BLRO는 대표 지점에서 정상 경로와 우회 경로의 품질과 정책을 함께 시험할 것을 제안합니다.
 
-## 주장과 근거
+## 경로와 보안을 나눠 확인하기
 
-| 주장 또는 결정 | 근거 | 운영 조치 |
-| --- | --- | --- |
-| SD-WAN은 회선 경로와 품질 제어를 검토한다 | 승인된 콘텐츠 전략의 글로벌 연결 기준 | 지역별 인터넷·전용회선 품질을 기록 |
-| SASE는 사용자와 애플리케이션 접근 보안을 검토한다 | 승인된 콘텐츠 전략의 글로벌 연결 기준 | 사용자·장치·지점별 정책과 로그 책임을 확인 |
+- SD-WAN은 정책과 회선 상태에 따라 경로를 선택합니다. 경로별 지연과 패킷 손실을 측정하고 어떤 조건에서 우회하는지 시험합니다.
+- SSE는 클라우드에서 접근 정책 등 보안 기능을 제공합니다. 사용자와 장치별로 경로 전환 전후의 허용·거부 기록을 비교합니다.
 
 ## 역할 구분
 
-SD-WAN은 여러 회선의 경로와 품질을 제어하는 데 초점을 두고, SASE는 사용자와 애플리케이션 접근에 필요한 보안 기능을 클라우드 경계에서 제공하는 접근입니다.
+예를 들어 화상회의가 끊겼다면 먼저 어느 회선으로 전환됐는지 확인합니다. 그 경로에서 업무 앱 접속도 거부됐다면 사용자 인증과 보안 정책 적용 기록을 같은 시간대에 맞춰 대조합니다.
 
 ## 함께 확인할 항목
 
@@ -40,4 +40,4 @@ SD-WAN은 여러 회선의 경로와 품질을 제어하는 데 초점을 두고
 - 장애 시 우회와 정책 일관성
 - 현지 지원, 로그와 운영 책임
 
-두 접근을 결합할 때는 제품 기능표보다 실제 트래픽 경로와 운영 절차를 기준으로 PoC를 설계합니다.
+도입 효과는 같은 지점과 업무에서 측정한 전환 전후 결과로 판단합니다. 제품을 함께 도입하는 것만으로 품질 개선을 보장할 수는 없습니다.

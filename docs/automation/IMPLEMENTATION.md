@@ -40,7 +40,7 @@ No commit, push, PR, merge, deploy, DNS or permission changes.
 - Drafts, local previews and delivery artifacts live under ignored runtime data,
   not inside the public approval registry or generated public export.
 - A real local runtime entry point can run without a successful public export.
-  Existing full build is currently blocked by overdue owner reviews. Do not
+  Overdue owner reviews block the public build. Do not
   forge renewal, change the clock, skip tests or relax that gate to make it pass.
 
 ## Shared HTTP contract

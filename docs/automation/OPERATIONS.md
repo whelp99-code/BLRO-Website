@@ -57,8 +57,9 @@ and supply the token privately. The test run also verified a dev console on
 port 4397. QA services, their temporary key and browser profile were removed
 after verification; those old QA addresses are not running installations.
 
-The public Next build remains gated by overdue owner reviews. Do not renew
-those approvals merely to make the build pass.
+Run `pnpm content:validate` before building the public site. The
+[December owner decision](review-20261213/owner-decision.md) covers only
+the reviewed versions. Do not renew dates merely to make the build pass.
 
 ## QA
 
