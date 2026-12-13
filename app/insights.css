@@ -1,4 +1,4 @@
-.insight-page { overflow: clip; }
+.insight-page { overflow: clip; overflow-wrap: anywhere; }
 .insight-index__filters { display: flex; flex-wrap: wrap; gap: var(--space-3); margin-bottom: var(--space-8); }
 .insight-index__filter { padding: var(--space-2) var(--space-4); border: 1px solid var(--color-line); border-radius: 999px; background: var(--color-canvas); color: var(--color-ink-muted); font: var(--type-eyebrow); letter-spacing: .06em; cursor: pointer; transition: color .15s ease, border-color .15s ease, background .15s ease; }
 .insight-index__filter:hover { color: var(--color-ink); border-color: var(--color-brand-strong); }
