@@ -13,6 +13,9 @@
 /.lighthouseci/
 /.wrangler/
 
+# local automation runtime (operator token, sqlite, previews, outbox)
+/.automation-runtime/
+
 # local files
 .DS_Store
 *.pem

@@ -28,6 +28,9 @@
     "test:lighthouse": "lhci autorun",
     "audit:high": "node scripts/audit-high.mjs",
     "audit:prod": "pnpm audit --prod --audit-level high",
+    "automation:serve": "node --experimental-transform-types tools/automation/cli.ts serve",
+    "automation:run": "node --experimental-transform-types tools/automation/cli.ts run",
+    "automation:tick": "node --experimental-transform-types tools/automation/cli.ts tick",
     "check": "pnpm lint && pnpm typecheck && pnpm test:policy && pnpm test:run && pnpm build",
     "check:release": "pnpm check && pnpm audit:high && pnpm test:e2e"
   },

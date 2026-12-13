@@ -101,6 +101,12 @@ Base unit: 4px.
 - Content ordering may change responsively, but content is never removed.
 - Cards are not the default. Lists, timelines, rules, and diagrams express relationships first.
 
+Layout: automation console - one command over several record lists -> stacked tab panels (skipped: host unreachable); scroll owner: document `main`; anti-patterns: a second viewport shell inside the public header, a stat-tile row, a card nested in a card.
+
+Layout: automation article editor - editable fields followed by a readable document -> intrinsic grid within the existing stacked panel (skipped: host unreachable); scroll owner: document `main`, with the sandboxed document owning its bounded preview; anti-patterns: a preview shrinking to an intrinsic 300px flex item, horizontal prose scrolling, and controls interrupting the document column.
+
+Layout: automation records on narrow screens - long subjects and operational columns must remain readable together -> stacked labelled rows below 640px within the existing table (skipped: host unreachable); scroll owner: document `main`; anti-patterns: eight-line subjects in narrow columns, hidden action columns, and two-dimensional scrolling for ordinary records.
+
 ## 5. Components
 
 ### Button
@@ -222,6 +228,32 @@ Base unit: 4px.
 - It uses the existing canvas/surface/field, hairline, accent, type, and spacing tokens; no new colors or decorative assets are introduced.
 - On mobile it is a numbered vertical sequence; at tablet and above it becomes four adjacent decision columns. Every stage remains readable without hover, animation, or color-only meaning.
 - The component is required for every public solution detail route so HCI, VDI, DR, network security, and SASE do not collapse into one generic template.
+
+### Automation console
+
+Operations screen at `/automation`. It is not a public page: `noindex`, absent from the sitemap and the navigation registry. Light tokens only. No new theme.
+
+- Primary action: `자동화 실행`. One primary button. Every other control is secondary or text.
+- Reference product: none. This is an internal operations list, not a cloned product surface.
+- Information priorities: 1 connection and the pipeline result, 2 the active record list, 3 the form for that list.
+- Left out on purpose: stat tiles, invented source counts, a confirm-subscription control, public-nav entry, token persistence, a timeout that calls a still-running request a failure.
+- Required content: loopback origin, bearer key, sources and collection, source items, article edit, local preview, local publish, improvements and apply, campaign create and materialize, outbox artifact preview, subscription request with advertising/privacy/night consent, schedule configure, due tick, full pipeline, run history, read-only review due.
+- Data shape: comparable records are tables; one pipeline result is a status line above the table; many domains are tabs, not cards.
+
+| State, and what decides it | The user sees | Next action offered | Requests that run | Must not show or run | Leaves by |
+| --- | --- | --- | --- | --- | --- |
+| Unknown: no successful read yet | connection form and "연결 후에 자료를 확인합니다." | 연결 | none | empty lists, zero counts, 자동화 실행 | a parsed snapshot |
+| Unknown: read in flight | "불러오는 중입니다." and the form values | none | GET state | empty lists, a failure | response |
+| Unknown: read failed | cause beside the connection, values kept | 다시 연결 | none until retry | empty lists, a saved notice | retry |
+| Empty: a loaded array has no rows | the fact for that list and how to add the first row | the add control for that list | none | an error for that list | a later snapshot with rows |
+| Loaded | rows from the snapshot only | 자동화 실행 | none | a spinner, the previous error | refresh or a write |
+| Saving | the same control box, label retained, `aria-busy` | none for that action | one POST | a second POST, "반영했습니다." | response |
+| Save failed | form values and the cause | 다시 시도 when the same action can be repeated | none until retry | a success notice, a cleared form | retry or edit |
+| Held: error code `held` or a schedule `lease` | "점유 중" and the server message or lease owner | wait, or 다시 시도 after the lease can end | none until retry | a completed run for that tick | a later snapshot |
+| Partial: returned run status `partial` | "일부만 반영되었습니다." plus the run id | inspect the run row | none | "완료" for that run | a later run |
+| Stale response: an older request id settles | no change | the control for the newer request | none | the older snapshot or its error | discarded |
+
+Reload drops the in-memory key and returns to unknown. The screen must say that, not restore a session from `localStorage` or the URL.
 
 ## 6. Motion & Interaction
 
