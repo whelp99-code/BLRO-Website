@@ -293,8 +293,8 @@
       "claimId": "claim-insight-iam-identity-center-account-access-optional",
       "locale": "ko",
       "approverRole": "publication-approver",
-      "source": "docs/automation/review-20261213/owner-decision.md",
-      "approvedAt": "2026-12-13",
+      "source": "docs/automation/review-20261219/owner-decision.md",
+      "approvedAt": "2026-12-19",
       "publicScopes": ["website:public:ko"],
       "evidenceRefs": [
         "https://aws.amazon.com/about-aws/whats-new/2026/08/aws-identity-center-accounts-optional/",
@@ -304,7 +304,7 @@
         "https://docs.aws.amazon.com/singlesignon/latest/userguide/permissionsetsconcept.html",
         "https://docs.aws.amazon.com/singlesignon/latest/userguide/assignusers.html"
       ],
-      "contentSha256": "56e3b4d7a6c10be15d4ac928913e2673b0711f10eaa73cc6ed1cb7bf0d0ace66",
+      "contentSha256": "26c4d21a4b58c53071ff1c85daaba8e60fcb0fd9d8b52c865448f3003f747b31",
       "reviewAt": "2027-03-13",
       "expiresAt": "2027-08-22"
     },
@@ -354,8 +354,8 @@
       "claimId": "claim-insight-cloudwatch-otel-promql-query-path",
       "locale": "ko",
       "approverRole": "publication-approver",
-      "source": "docs/automation/review-20261213/owner-decision.md",
-      "approvedAt": "2026-12-13",
+      "source": "docs/automation/review-20261219/owner-decision.md",
+      "approvedAt": "2026-12-19",
       "publicScopes": ["website:public:ko"],
       "evidenceRefs": [
         "https://aws.amazon.com/about-aws/whats-new/2026/06/amazon-cloudwatch-otel-metrics/",
@@ -364,7 +364,7 @@
         "https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch-OTelEnrichment.html",
         "https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/EnableResourceTagsOnTelemetry.html"
       ],
-      "contentSha256": "697d60ad2af416f4356c6c46448e5020535b5554e6e4504aad91411d63d8b8e7",
+      "contentSha256": "836e67d1593e5505d7a545f2738f933275bd240c520d9c50bf9cec05b2a5c8ac",
       "reviewAt": "2027-03-13",
       "expiresAt": "2027-08-22"
     }
