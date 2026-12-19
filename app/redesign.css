@@ -1072,16 +1072,11 @@ html.js-io:not(.js-timeline) .life-progress.is-drawn {
 }
 
 .tour__chips {
-  position: absolute;
-  top: 1rem;
-  left: 50%;
-  z-index: 3;
   display: flex;
-  max-width: calc(100% - 2rem);
+  width: min(1120px, calc(100% - 2rem));
   flex-wrap: wrap;
-  justify-content: center;
   gap: 0.4rem;
-  transform: translateX(-50%);
+  margin: 0 auto 1rem;
 }
 
 .tour__chips button {

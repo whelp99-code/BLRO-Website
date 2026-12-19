@@ -79,6 +79,13 @@ export function DatacenterTour() {
         <p>구역을 고르면 그곳에서 무엇을 정하는지 보여 드립니다.</p>
       </div>
       <div className="tour__track">
+        <div aria-label="구역 이동" className="tour__chips" role="group">
+          {ZONES.map((item, index) => (
+            <button aria-pressed={index === zone} key={item.key} onClick={() => showZone(index)} type="button">
+              {item.name}
+            </button>
+          ))}
+        </div>
         <div className="tour__stage">
           <canvas aria-hidden="true" className="tour__canvas" ref={canvasRef} />
           {[0, 1, 2].map((i) => (
@@ -96,13 +103,6 @@ export function DatacenterTour() {
               {i + 1}
             </button>
           ))}
-          <div aria-label="구역 이동" className="tour__chips" role="group">
-            {ZONES.map((item, index) => (
-              <button aria-pressed={index === zone} key={item.key} onClick={() => showZone(index)} type="button">
-                {item.name}
-              </button>
-            ))}
-          </div>
           {current ? (
             <div aria-live="polite" className="tour__panel">
               <p className="tour__kicker">{String(zone + 1).padStart(2, "0")} / {String(ZONES.length).padStart(2, "0")} 구역</p>

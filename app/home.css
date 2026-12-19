@@ -744,6 +744,10 @@
   margin: 0;
 }
 
+.rd .track-list__items h3 {
+  font-weight: 700;
+}
+
 .track-list__items p,
 .track-list__period {
   color: var(--ink-soft);
