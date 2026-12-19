@@ -27,7 +27,7 @@ export function DiagnosticSummarySample() {
         <Eyebrow>받게 되는 내용</Eyebrow>
         <Heading id="diagnostic-summary-heading" level={2}>상담 후 받게 될 진단 요약의 형태</Heading>
         <Text>
-          아래는 익명 환경을 전제로 한 공개용 예시입니다. 특정 제품 추천이나 고객 결과를 약속하지 않고, 다음 의사결정에 필요한 조건과 검증 범위를 남깁니다.
+          상담 내용을 바탕으로 다음 결정에 필요한 조건과 확인할 범위를 정리해 드립니다. 아래는 예시입니다.
         </Text>
       </div>
       <dl aria-label="전환 진단 요약 예시">

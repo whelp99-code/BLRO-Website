@@ -7,7 +7,7 @@ describe("contact page", () => {
   it("keeps the conversion context and requires explicit privacy consent before secure intake can be enabled", () => {
     render(<ContactPage />)
 
-    expect(screen.getByRole("heading", { level: 1, name: /역할을 먼저 고릅니다/u })).toBeVisible()
+    expect(screen.getByRole("heading", { level: 1, name: "무엇을 도와드릴까요?" })).toBeVisible()
     expect(screen.getByRole("link", { name: "기업 고객" })).toHaveAttribute("aria-current", "page")
     expect(screen.queryByText(/할지보다/u)).not.toBeInTheDocument()
     expect(screen.queryByText(/하는지를/u)).not.toBeInTheDocument()

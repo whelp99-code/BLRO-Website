@@ -4,9 +4,9 @@ import Script from "next/script"
 import { useSearchParams } from "next/navigation"
 import { useState } from "react"
 import { emitAnalyticsEvent } from "@/components/analytics/emit-analytics-event"
-import { useLazyTurnstile } from "@/components/contact/use-lazy-turnstile"
 import { submitInquiry, type InquiryTopic } from "@/lib/lead-api"
 import { PRIVACY_NOTICE_VERSION } from "@/lib/privacy-notice"
+import { company } from "@/lib/site"
 import { resolveLeadApiUrl, resolveTurnstileSiteKey } from "@/lib/public-runtime"
 
 const endpoint = resolveLeadApiUrl(process.env["NEXT_PUBLIC_LEAD_API_URL"], process.env.NODE_ENV, process.env["NEXT_PUBLIC_SITE_URL"])
@@ -33,14 +33,12 @@ export function InquiryForm() {
   const searchParams = useSearchParams()
   const [status, setStatus] = useState<"idle" | "submitting" | "success" | "error">("idle")
   const [hasStarted, setHasStarted] = useState(false)
-  const { formRef, shouldLoad, trigger } = useLazyTurnstile()
   const topic = topicFromType(searchParams?.get("type") ?? null)
   const product = searchParams?.get("product") === "hci" ? "hci" : undefined
   const analyticsCtaId = contactCtaId(searchParams?.get("type") ?? null)
   const ready = endpoint !== undefined && siteKey !== undefined
 
   function trackStart() {
-    trigger()
     if (hasStarted) return
     setHasStarted(true)
     emitAnalyticsEvent("form_started", { ctaId: analyticsCtaId, placement: "contact-form", topic })
@@ -87,15 +85,16 @@ export function InquiryForm() {
   }
 
   return (
-    <form className="inquiry-form" onFocusCapture={trackStart} onSubmit={onSubmit} ref={formRef}>
-      {siteKey && shouldLoad ? <Script src="https://challenges.cloudflare.com/turnstile/v0/api.js" strategy="afterInteractive" /> : null}
+    <form className="inquiry-form" onFocusCapture={trackStart} onSubmit={onSubmit}>
+      {/* Turnstile 스크립트(약 700KB)는 첫 화면 로딩과 겹치지 않도록 입력을 시작할 때 불러온다. */}
+      {siteKey && hasStarted ? <Script src="https://challenges.cloudflare.com/turnstile/v0/api.js" strategy="afterInteractive" /> : null}
       <div className="inquiry-form__grid">
-        <label>회사명<input autoComplete="organization" name="company" required /></label>
-        <label>담당자명<input autoComplete="name" name="name" required /></label>
-        <label>업무용 이메일<input autoComplete="email" name="workEmail" required type="email" /></label>
-        <label>연락처 <span>(선택)</span><input autoComplete="tel" name="phone" type="tel" /></label>
+        <label><span className="inquiry-form__label">회사명</span><input autoComplete="organization" name="company" required /></label>
+        <label><span className="inquiry-form__label">담당자명</span><input autoComplete="name" name="name" required /></label>
+        <label><span className="inquiry-form__label">업무용 이메일</span><input autoComplete="email" name="workEmail" required type="email" /></label>
+        <label><span className="inquiry-form__label">연락처 <small>(선택)</small></span><input autoComplete="tel" name="phone" type="tel" /></label>
       </div>
-      <label>현재 상황과 검토 목적 <span>(선택)</span><textarea name="message" rows={5} /></label>
+      <label><span className="inquiry-form__label">현재 상황과 검토 목적 <small>(선택)</small></span><textarea name="message" rows={5} /></label>
       {siteKey ? <div className="cf-turnstile" data-action="turnstile-spin-v2" data-sitekey={siteKey} /> : null}
       <label className="inquiry-form__consent">
         <input name="privacyConsent" required type="checkbox" />
@@ -105,7 +104,7 @@ export function InquiryForm() {
       <p className="inquiry-form__fallback">
         폼 제출이 어렵다면 <a className="blro-link" href="mailto:jm.park@blro.co.kr">jm.park@blro.co.kr</a>로 메일을 보내 주세요.
       </p>
-      {status === "success" ? <p className="inquiry-form__success" role="status">상담 요청을 접수했습니다. 확인 후 연락드리겠습니다.</p> : null}
+      {status === "success" ? <p className="inquiry-form__success" role="status">상담 요청을 접수했습니다. {company.replyWithin} 연락드리겠습니다.</p> : null}
       {status === "error" ? <p className="inquiry-form__error" role="alert">접수에 실패했습니다. 정보를 확인한 뒤 다시 시도해 주세요.</p> : null}
       <button className="blro-button blro-button--primary" disabled={!ready || status === "submitting"} type="submit">
         {status === "submitting" ? "접수 중" : "상담 요청 보내기"}

@@ -1,7 +1,7 @@
 import { cleanup, render, screen } from "@testing-library/react"
 import { afterEach, describe, expect, it, vi } from "vitest"
 import { ContactPathGuide } from "@/components/contact/contact-path-guide"
-import { RoleChecklist } from "@/components/redesign/role-checklist"
+import { RoleSwitch } from "@/components/redesign/role-checklist"
 
 const searchParamsValue = vi.hoisted(() => ({ current: "" }))
 
@@ -21,7 +21,7 @@ describe("contact role routing", () => {
   ])("keeps the selected role and inquiry guide aligned for %s", (query, role, guide) => {
     searchParamsValue.current = query
 
-    render(<><RoleChecklist /><ContactPathGuide /></>)
+    render(<><RoleSwitch /><ContactPathGuide /></>)
 
     expect(screen.getByRole("link", { name: role })).toHaveAttribute("aria-current", "page")
     expect(screen.getByRole("complementary", { name: guide })).toBeVisible()

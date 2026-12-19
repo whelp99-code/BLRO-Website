@@ -13,7 +13,7 @@ const ROLES = [
       "관심 제품이 있으면 그 이름",
       "현재 환경 한 단락",
       "연락처",
-      "계정 비밀번호는 받지 않습니다",
+      "계정 비밀번호는 적지 마세요",
     ],
   },
   {
@@ -24,8 +24,8 @@ const ROLES = [
       "회사명과 담당",
       "제안하려는 고객 상황",
       "이미 합의된 범위",
-      "성공 기준과 롤백을 문서에 남길 수 있는지",
-      "비밀번호와 고객 자격 증명은 받지 않습니다",
+      "원하는 일정",
+      "비밀번호는 적지 마세요",
     ],
   },
   {
@@ -36,7 +36,7 @@ const ROLES = [
       "제품과 버전",
       "증상",
       "이미 확인한 단계",
-      "포트 번호는 이 목록에 없습니다. 공식 문서 확인이 필요합니다",
+      "오류 메시지나 로그",
     ],
   },
 ] as const
@@ -52,24 +52,36 @@ function selectedRole(type: string | null, role: string | null): RoleId {
   return "customer"
 }
 
-export function RoleChecklist() {
+function useRole() {
   const params = useSearchParams()
   const role = selectedRole(params?.get("type") ?? null, params?.get("role") ?? null)
   const product = params?.get("product") === "hci" ? "hci" : undefined
+  return { role, product }
+}
+
+export function RoleSwitch() {
+  const { role, product } = useRole()
+
+  return (
+    <div aria-label="상담 역할" className="rd-role-switch" role="group">
+      {ROLES.map((item) => (
+        <Link aria-current={role === item.id ? "page" : undefined} href={product === undefined ? item.href : `${item.href}&product=${product}`} key={item.id} scroll={false}>
+          {item.label}
+        </Link>
+      ))}
+    </div>
+  )
+}
+
+export function RoleChecklist() {
+  const { role } = useRole()
   const active = ROLES.find((item) => item.id === role)
   const items = active ? active.items : VENDOR_ITEMS
   const label = active ? active.label : "한국 시장 실행"
 
   return (
     <div className="rd-role-panel">
-      <div aria-label="상담 역할" className="rd-role-switch" role="group">
-        {ROLES.map((item) => (
-          <Link aria-current={role === item.id ? "page" : undefined} href={product === undefined ? item.href : `${item.href}&product=${product}`} key={item.id} scroll={false}>
-            {item.label}
-          </Link>
-        ))}
-      </div>
-      <p className="rd-kicker">{label} 확인 목록</p>
+      <p className="rd-kicker">{label} · 함께 적으면 좋은 내용</p>
       <ol aria-live="polite" className="rd-checklist">
         {items.map((item, index) => (
           <li key={item}>
