@@ -1,7 +1,6 @@
 "use client"
 
 import Script from "next/script"
-import { useSearchParams } from "next/navigation"
 import { useState } from "react"
 import { emitAnalyticsEvent } from "@/components/analytics/emit-analytics-event"
 import { submitInquiry, type InquiryTopic } from "@/lib/lead-api"
@@ -29,24 +28,33 @@ function contactCtaId(type: string | null): "contact-customer-project" | "contac
   return "contact-general"
 }
 
+// 주소의 문의 유형은 입력과 제출 시점에 읽는다. 렌더링에 쓰면 양식이 늦게 나타나 화면이 밀린다.
+function readInquiryContext() {
+  const params = new URLSearchParams(window.location.search)
+  const type = params.get("type")
+  return {
+    topic: topicFromType(type),
+    product: params.get("product") === "hci" ? ("hci" as const) : undefined,
+    analyticsCtaId: contactCtaId(type),
+  }
+}
+
 export function InquiryForm() {
-  const searchParams = useSearchParams()
   const [status, setStatus] = useState<"idle" | "submitting" | "success" | "error">("idle")
   const [hasStarted, setHasStarted] = useState(false)
-  const topic = topicFromType(searchParams?.get("type") ?? null)
-  const product = searchParams?.get("product") === "hci" ? "hci" : undefined
-  const analyticsCtaId = contactCtaId(searchParams?.get("type") ?? null)
   const ready = endpoint !== undefined && siteKey !== undefined
 
   function trackStart() {
     if (hasStarted) return
     setHasStarted(true)
+    const { topic, analyticsCtaId } = readInquiryContext()
     emitAnalyticsEvent("form_started", { ctaId: analyticsCtaId, placement: "contact-form", topic })
   }
 
   async function onSubmit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault()
     if (!ready) return
+    const { topic, product, analyticsCtaId } = readInquiryContext()
     const form = event.currentTarget
     const formData = new FormData(form)
     if (formData.get("privacyConsent") !== "on") {

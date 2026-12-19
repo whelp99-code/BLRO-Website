@@ -2,13 +2,8 @@ import { fireEvent, render, screen } from "@testing-library/react"
 import userEvent from "@testing-library/user-event"
 import { beforeEach, describe, expect, it, vi } from "vitest"
 
-const { submitInquiryMock, searchParamsValue } = vi.hoisted(() => ({
+const { submitInquiryMock } = vi.hoisted(() => ({
   submitInquiryMock: vi.fn<() => Promise<void>>(),
-  searchParamsValue: { current: "" },
-}))
-
-vi.mock("next/navigation", () => ({
-  useSearchParams: () => new URLSearchParams(searchParamsValue.current),
 }))
 
 vi.mock("@/lib/lead-api", () => ({
@@ -21,7 +16,6 @@ describe("InquiryForm", () => {
     vi.unstubAllEnvs()
     submitInquiryMock.mockReset()
     submitInquiryMock.mockResolvedValue(undefined)
-    searchParamsValue.current = ""
     window.history.replaceState({}, "", "/contact")
   })
 
@@ -90,7 +84,7 @@ describe("InquiryForm", () => {
 
   it("preserves partner intent in the inquiry payload", async () => {
     const user = userEvent.setup()
-    searchParamsValue.current = "type=partner-collaboration"
+    window.history.replaceState({}, "", "/contact?type=partner-collaboration")
     vi.stubEnv("NEXT_PUBLIC_LEAD_API_URL", "https://api.blro.co.kr")
     vi.stubEnv("NEXT_PUBLIC_TURNSTILE_SITE_KEY", "test-site-key")
 
@@ -124,7 +118,7 @@ describe("InquiryForm", () => {
 
   it("puts the HCI page product flag in the inquiry submit payload", async () => {
     const user = userEvent.setup()
-    searchParamsValue.current = "type=customer-project&role=customer&product=hci"
+    window.history.replaceState({}, "", "/contact?type=customer-project&role=customer&product=hci")
     vi.stubEnv("NEXT_PUBLIC_LEAD_API_URL", "https://api.blro.co.kr")
     vi.stubEnv("NEXT_PUBLIC_TURNSTILE_SITE_KEY", "test-site-key")
 

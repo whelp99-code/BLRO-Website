@@ -52,16 +52,23 @@ function selectedRole(type: string | null, role: string | null): RoleId {
   return "customer"
 }
 
-function useRole() {
-  const params = useSearchParams()
-  const role = selectedRole(params?.get("type") ?? null, params?.get("role") ?? null)
-  const product = params?.get("product") === "hci" ? "hci" : undefined
-  return { role, product }
+type ContactRoleProps = {
+  readonly product?: "hci" | undefined
+  readonly role: RoleId
 }
 
-export function RoleSwitch() {
-  const { role, product } = useRole()
+export const DEFAULT_CONTACT_ROLE: ContactRoleProps = { role: "customer" }
 
+function useContactRole(): ContactRoleProps {
+  const params = useSearchParams()
+  return {
+    role: selectedRole(params?.get("type") ?? null, params?.get("role") ?? null),
+    product: params?.get("product") === "hci" ? "hci" : undefined,
+  }
+}
+
+// 주소를 읽기 전에도 같은 자리를 차지하도록 View를 Suspense 대체 화면으로 쓴다.
+export function RoleSwitchView({ product, role }: ContactRoleProps) {
   return (
     <div aria-label="상담 역할" className="rd-role-switch" role="group">
       {ROLES.map((item) => (
@@ -73,8 +80,11 @@ export function RoleSwitch() {
   )
 }
 
-export function RoleChecklist() {
-  const { role } = useRole()
+export function RoleSwitch() {
+  return <RoleSwitchView {...useContactRole()} />
+}
+
+export function RoleChecklistView({ role }: ContactRoleProps) {
   const active = ROLES.find((item) => item.id === role)
   const items = active ? active.items : VENDOR_ITEMS
   const label = active ? active.label : "한국 시장 실행"
@@ -91,4 +101,8 @@ export function RoleChecklist() {
       </ol>
     </div>
   )
+}
+
+export function RoleChecklist() {
+  return <RoleChecklistView {...useContactRole()} />
 }

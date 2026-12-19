@@ -1,10 +1,10 @@
 import type { Metadata } from "next"
 import { Suspense } from "react"
 import { Eyebrow, Heading, Text } from "@/components/content/typography"
-import { ContactPathGuide } from "@/components/contact/contact-path-guide"
+import { ContactPathGuide, ContactPathGuideView, DEFAULT_CONTACT_CONTEXT } from "@/components/contact/contact-path-guide"
 import { DiagnosticSummarySample } from "@/components/contact/diagnostic-summary-sample"
 import { InquiryForm } from "@/components/contact/inquiry-form"
-import { RoleChecklist, RoleSwitch } from "@/components/redesign/role-checklist"
+import { DEFAULT_CONTACT_ROLE, RoleChecklist, RoleChecklistView, RoleSwitch, RoleSwitchView } from "@/components/redesign/role-checklist"
 import { Container } from "@/components/layout/container"
 import { Section } from "@/components/layout/section"
 import { canonicalMetadata, company } from "@/lib/site"
@@ -29,16 +29,16 @@ export default function ContactPage() {
           <div className="contact-page__main">
             <Heading id="contact-heading" level={1}>무엇을 도와드릴까요?</Heading>
             <Text>회사명, 담당자명, 이메일만 적으셔도 됩니다. {company.replyWithin} 회신드립니다.</Text>
-            <Suspense fallback={<div className="rd-role-switch" aria-hidden="true" />}><RoleSwitch /></Suspense>
+            <Suspense fallback={<RoleSwitchView {...DEFAULT_CONTACT_ROLE} />}><RoleSwitch /></Suspense>
             <div id="inquiry-form">
-              <Suspense fallback={null}><InquiryForm /></Suspense>
+              <InquiryForm />
             </div>
           </div>
           <div className="contact-page__side">
-            <Suspense fallback={<div className="contact-path-guide" aria-hidden="true" />}>
+            <Suspense fallback={<ContactPathGuideView {...DEFAULT_CONTACT_CONTEXT} />}>
               <ContactPathGuide />
             </Suspense>
-            <Suspense fallback={<div className="rd-role-panel" aria-hidden="true" />}>
+            <Suspense fallback={<RoleChecklistView {...DEFAULT_CONTACT_ROLE} />}>
               <RoleChecklist />
             </Suspense>
             <p className="contact-page__direct">

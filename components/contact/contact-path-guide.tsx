@@ -17,6 +17,23 @@ const CONTACT_CONTEXTS = {
   },
 } as const
 
+type ContactPathGuideViewProps = {
+  readonly detail: string
+  readonly label: string
+}
+
+export const DEFAULT_CONTACT_CONTEXT: ContactPathGuideViewProps = CONTACT_CONTEXTS["customer-project"]
+
+export function ContactPathGuideView({ detail, label }: ContactPathGuideViewProps) {
+  return (
+    <aside aria-label={label} aria-live="polite" className="contact-path-guide">
+      <span className="contact-path-guide__label">선택한 시작점</span>
+      <strong>{label}</strong>
+      <p>{detail}</p>
+    </aside>
+  )
+}
+
 export function ContactPathGuide() {
   const searchParams = useSearchParams()
   const type = searchParams?.get("type") ?? null
@@ -32,11 +49,5 @@ export function ContactPathGuide() {
           }
         : CONTACT_CONTEXTS["customer-project"]
 
-  return (
-    <aside aria-label={context.label} aria-live="polite" className="contact-path-guide">
-      <span className="contact-path-guide__label">선택한 시작점</span>
-      <strong>{context.label}</strong>
-      <p>{context.detail}</p>
-    </aside>
-  )
+  return <ContactPathGuideView {...context} />
 }
