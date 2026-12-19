@@ -364,7 +364,7 @@
         "https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch-OTelEnrichment.html",
         "https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/EnableResourceTagsOnTelemetry.html"
       ],
-      "contentSha256": "836e67d1593e5505d7a545f2738f933275bd240c520d9c50bf9cec05b2a5c8ac",
+      "contentSha256": "b02438afb9be69b00630f0174b942b55f60ac91a6406fc0f3e7c044f8068cf29",
       "reviewAt": "2027-03-13",
       "expiresAt": "2027-08-22"
     }
