@@ -31,11 +31,17 @@ export const metadata: Metadata = {
   },
 }
 
+const FONT_STYLESHEET = "/fonts/pretendard/pretendard.css?v=1"
+// 글꼴 선언 92개가 첫 화면을 막지 않도록 스크립트로 붙인다. 그동안은 폭을 맞춘 대체 글꼴로 보인다.
+const FONT_LOADER = `var l=document.createElement("link");l.rel="stylesheet";l.href="${FONT_STYLESHEET}";document.head.append(l)`
+
 export default function RootLayout({ children }: Readonly<{ children: ReactNode }>) {
   return (
     <html lang="ko">
       <body>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([organizationStructuredData, websiteStructuredData]).replaceAll("<", "\\u003c") }} />
+        <script dangerouslySetInnerHTML={{ __html: FONT_LOADER }} />
+        <noscript><link href={FONT_STYLESHEET} rel="stylesheet" /></noscript>
         <a className="blro-skip-link" href="#main-content">
           본문으로 건너뛰기
         </a>
