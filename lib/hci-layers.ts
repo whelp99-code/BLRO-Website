@@ -11,7 +11,7 @@ export const HCI_LAYERS: readonly HciLayer[] = [
     key: "compute",
     name: "컴퓨트",
     summary: "업무 시스템을 올리는 층입니다.",
-    points: ["올릴 업무 시스템과 지금 가상화의 종류를 적어 주세요.", "전환 중 멈출 수 있는 시간과 되돌릴 조건을 알려 주세요.", "필요한 대수와 성능은 상담에서 확인합니다."],
+    points: ["올릴 업무 시스템과 지금 가상화의 종류를 적어 주세요.", "전환 중 멈출 수 있는 시간과 되돌릴 조건을 알려 주세요.", "업무량에 맞춰 필요한 대수와 성능을 계산해 드립니다."],
   },
   {
     key: "storage",
@@ -29,6 +29,6 @@ export const HCI_LAYERS: readonly HciLayer[] = [
     key: "management",
     name: "관리",
     summary: "자원과 운영 담당을 다루는 층입니다.",
-    points: ["HCI 관리 화면과 별개로, 자원 관리와 운영 담당 체계(SCP)가 필요한지 확인합니다.", "국내 공급 조건과 BLRO 수행 범위는 상담에서 정리합니다."],
+    points: ["HCI 관리 화면과 별개로, 자원 관리와 운영 담당 체계(SCP)가 필요한지 확인합니다.", "공급, 설치, 이전, 유지보수 가운데 맡기실 범위를 정합니다."],
   },
 ] as const

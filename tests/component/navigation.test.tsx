@@ -13,7 +13,7 @@ describe("desktop navigation", () => {
     const user = userEvent.setup()
     render(<DesktopNav pathname="/solutions/network-security" />)
     const solutions = screen.getByRole("button", { name: "솔루션 메뉴" })
-    const projects = screen.getByRole("link", { name: "판단 과정" })
+    const projects = screen.getByRole("link", { name: "수행 실적" })
     expect(solutions).not.toHaveAttribute("tabindex", "-1")
     solutions.focus()
 
@@ -251,8 +251,8 @@ describe("route-derived shell components", () => {
     expect(within(footer).getByText("420-87-02727")).toHaveClass("blro-nowrap")
     expect(within(footer).queryByText("주소")).not.toBeInTheDocument()
     expect(within(footer).queryByText("소재지는 확인 전이라 적지 않습니다.")).not.toBeInTheDocument()
-    expect(within(footer).getByText("AI 자동화")).toHaveClass("blro-nowrap")
-    expect(within(footer).getByText("실행 파트너")).toHaveClass("blro-nowrap")
+    expect(within(footer).getByText("네트워크 보안")).toHaveClass("blro-nowrap")
+    expect(within(footer).getByText("운영까지 지원")).toHaveClass("blro-nowrap")
   })
 
   it("keeps the diagnostic scope CTA in order with primary hierarchy", () => {

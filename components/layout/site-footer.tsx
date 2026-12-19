@@ -3,6 +3,7 @@
 import { usePathname } from "next/navigation"
 import { Container } from "@/components/layout/container"
 import { LocaleSwitch } from "@/components/layout/locale-switch"
+import { company } from "@/lib/site"
 import {
   footerBusinessRoutes,
   footerInquiries,
@@ -21,18 +22,18 @@ export function SiteFooter({ pathname }: SiteFooterProps) {
         <div className="blro-site-footer__identity">
           <strong>BLRO</strong>
           <p>
-            엔터프라이즈 기술과 보안, 파트너 사업, <span className="blro-nowrap">AI 자동화</span>
-            {"를 연결하는 "}
-            <span className="blro-nowrap">실행 파트너</span>입니다.
+            서버 가상화와 VDI, <span className="blro-nowrap">네트워크 보안</span>을 구축하고 <span className="blro-nowrap">운영까지 지원</span>합니다.
           </p>
           <p>
-            주식회사 베를로 · 대표 박재민 · 사업자등록번호{" "}
-            <span className="blro-nowrap">420-87-02727</span>
+            {company.name} · 대표 {company.representative} · 사업자등록번호{" "}
+            <span className="blro-nowrap">{company.registrationNumber}</span>
             {" · "}
-            <a href="tel:010-8896-1260">010-8896-1260</a>
+            <a href={`tel:${company.phone}`}>{company.phone}</a>
             {" · "}
-            <a href="mailto:jm.park@blro.co.kr">jm.park@blro.co.kr</a>
+            <a href={`mailto:${company.email}`}>{company.email}</a>
           </p>
+          <p>{company.address}</p>
+          <p>{company.partnership} · 문의 회신 {company.replyWithin}</p>
         </div>
         <nav aria-label="사업">
           <h2>사업</h2>

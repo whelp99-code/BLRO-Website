@@ -120,7 +120,7 @@ export function SecurityFlow() {
           setMode("3d")
         })
       }, 250)
-    }, { rootMargin: "200px" })
+    }, { threshold: 0.15 })
     observer.observe(root)
     return () => {
       cancelled = true

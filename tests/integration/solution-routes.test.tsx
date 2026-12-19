@@ -37,7 +37,7 @@ describe("solution routes", () => {
     const markup = renderToStaticMarkup(page)
 
     // Then
-    expect(metadata.title).toBe("네트워크와 보안 · Solutions")
+    expect(metadata.title).toBe("네트워크와 보안 · 솔루션")
     expect(markup).toContain("검토가 필요한 상황")
     expect(markup).toContain("BLRO의 역할")
     expect(markup).toContain("주요 산출물")

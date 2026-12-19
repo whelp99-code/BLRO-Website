@@ -9,9 +9,9 @@ const STEPS = [
 export function LifecycleFigure() {
   return (
     <figure className="rd-panel life-pin">
-      <figcaption className="rd-kicker">설명 그림 · 서비스 라이프사이클</figcaption>
+      <figcaption className="rd-kicker">서비스 흐름</figcaption>
       <svg aria-labelledby="lifeTitle" className="life-svg" role="img" viewBox="0 0 420 280">
-        <title id="lifeTitle">도입, 전환, 구축, 운영, 기술지원 다섯 단계. 스크롤에 따라 진행선이 그려집니다.</title>
+        <title id="lifeTitle">도입, 전환, 구축, 운영, 기술지원 다섯 단계</title>
         <path className="life-rail" d="M36 48 V248" />
         <path className="life-progress" d="M36 48 V248" pathLength={100} />
         {STEPS.map((step, index) => (

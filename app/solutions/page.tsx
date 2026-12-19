@@ -4,7 +4,7 @@ import { canonicalMetadata } from "@/lib/site"
 import { getSolutionCatalog } from "@/lib/solutions"
 
 export const metadata: Metadata = {
-  title: "Solutions",
+  title: "솔루션",
   description: "HCI, VDI, 데이터 보호, 네트워크 보안과 SASE를 운영 조건과 검증 기준에서 살펴봅니다.",
   ...canonicalMetadata("/solutions"),
 }

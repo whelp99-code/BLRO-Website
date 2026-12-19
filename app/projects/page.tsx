@@ -1,32 +1,20 @@
 import type { Metadata } from "next"
 import Link from "next/link"
+import { TrackRecordList } from "@/components/marketing/track-record-list"
 import { canonicalMetadata } from "@/lib/site"
+import { TRACK_ACTIVE_COUNT, TRACK_CUSTOMERS, TRACK_DONE_COUNT, TRACK_YEAR } from "@/lib/track-records"
 
 export const metadata: Metadata = {
-  title: "판단 과정",
-  description: "고객 식별 정보 없이, 전환에서 반복되는 판단 과정을 단계로 보여 줍니다.",
+  title: "수행 실적",
+  description: "베를로가 2026년에 수행한 서버 가상화·HCI, VDI, 네트워크 보안, 재해복구 프로젝트를 고객과 시기별로 안내합니다.",
   ...canonicalMetadata("/projects"),
 }
 
-const SCENARIOS = [
-  {
-    number: "01",
-    heading: "가상화·HCI 전환 사전 진단",
-    summary: "기존 플랫폼의 비용·운영 부담이 커졌을 때, 대체 기술을 고르기 전에 워크로드와 전환 조건을 분류하는 과정입니다.",
-    items: ["우선순위 워크로드와 의존성 분류", "용량·장애도메인·데이터 보호 기준", "PoC(개념 검증), 전환 파동, 롤백 조건의 정의"],
-  },
-  {
-    number: "02",
-    heading: "분산 환경의 보안 접근 구조 재정의",
-    summary: "지점·원격 사용자·클라우드가 함께 있는 환경에서 접근 정책과 운영 책임을 다시 정리하는 과정입니다.",
-    items: ["사용자·장치·애플리케이션 접근 흐름", "기존 VPN·ZTNA·네트워크 정책의 경계", "장애 대응과 정책 변경의 운영 책임"],
-  },
-  {
-    number: "03",
-    heading: "반복 운영 업무의 자동화 검증",
-    summary: "운영 팀의 반복 작업을 줄이되, 승인·기록·예외 처리가 필요한 지점을 유지하는 과정입니다.",
-    items: ["반복 업무와 입력 데이터의 신뢰성 확인", "사람 승인과 자동 실행의 경계", "예외 처리, 감사 기록, 운영 인수 기준"],
-  },
+const STEPS = [
+  ["현재 환경 확인", "옮길 업무 시스템과 의존 관계, 용량, 지켜야 할 업무 시간을 확인합니다."],
+  ["통과 기준 합의", "시험 항목과 성공 조건, 문제가 생겼을 때 되돌리는 조건을 문서로 정합니다."],
+  ["구축과 이전", "합의한 순서대로 설치하고 옮기며, 단계마다 동작을 확인합니다."],
+  ["검수와 인수", "구성, 계정 담당, 백업 담당, 남은 과제를 정리해 운영 담당자에게 넘깁니다."],
 ] as const
 
 export default function ProjectsPage() {
@@ -34,32 +22,34 @@ export default function ProjectsPage() {
     <article className="rd">
       <section className="rd-hero">
         <div className="rd-wrap">
-          <p className="rd-kicker">판단 과정</p>
-          <h1 className="blro-heading blro-heading--h1">고객명이 아닌 판단 과정으로 보여 줍니다.</h1>
-          <p className="rd-lead">공개 승인되지 않은 고객명, 성과 수치, 계약 내용은 사용하지 않습니다. 아래는 특정 고객의 결과가 아니라, 검토가 어떤 순서로 시작되는지에 대한 공개용 과정입니다.</p>
+          <p className="rd-kicker">수행 실적</p>
+          <h1 className="blro-heading blro-heading--h1">{TRACK_YEAR}년에 수행한 프로젝트입니다.</h1>
+          <p className="rd-lead">고객 {TRACK_CUSTOMERS.length}곳에서 {TRACK_DONE_COUNT}건을 마쳤고, {TRACK_ACTIVE_COUNT}건을 진행하고 있습니다.</p>
+          <p>협력사와 함께 수행한 프로젝트를 포함합니다.</p>
         </div>
       </section>
-      <section className="rd-chapter">
-        <div className="rd-wrap rd-steps">
-          {SCENARIOS.map((scenario) => (
-            <article className="rd-step" data-reveal key={scenario.number}>
-              <div className="rd-idx">{scenario.number}</div>
-              <div>
-                <h2>{scenario.heading}</h2>
-                <p>{scenario.summary}</p>
-                <ol>
-                  {scenario.items.map((item, index) => (
-                    <li key={item}>
-                      <span className="rd-idx">{scenario.number}-{String(index + 1)}</span> {item}
-                    </li>
-                  ))}
-                </ol>
-              </div>
-            </article>
-          ))}
-        </div>
+      <section aria-labelledby="records-heading" className="rd-chapter">
         <div className="rd-wrap">
-          <Link className="rd-btn rd-btn-primary" href="/contact?type=customer-project&role=customer">도입·운영 상담하기</Link>
+          <h2 id="records-heading">분야별로 살펴보기</h2>
+          <TrackRecordList />
+        </div>
+      </section>
+      <section aria-labelledby="steps-heading" className="rd-band">
+        <div className="rd-wrap">
+          <h2 id="steps-heading">프로젝트는 이렇게 진행합니다.</h2>
+          <ol className="track-steps">
+            {STEPS.map(([title, detail], index) => (
+              <li key={title}>
+                <span className="rd-idx">{String(index + 1).padStart(2, "0")}</span>
+                <h3>{title}</h3>
+                <p>{detail}</p>
+              </li>
+            ))}
+          </ol>
+          <p className="rd-actions">
+            <Link className="rd-btn rd-btn-primary" href="/contact?type=customer-project&role=customer">비슷한 프로젝트 상담하기</Link>
+            <Link className="rd-btn rd-btn-ghost" href="/solutions#sangfor-cases">제조사 공개 국내 사례</Link>
+          </p>
         </div>
       </section>
     </article>

@@ -12,7 +12,7 @@ const sourceVerificationDates = [...new Set(SANGFOR_KOREA_CASES.map((item) => it
 
 export function SangforKoreaCases() {
   return (
-    <section aria-labelledby="sangfor-cases-heading" className="external-cases">
+    <section aria-labelledby="sangfor-cases-heading" className="external-cases" id="sangfor-cases">
       <div className="external-cases__heading">
         <div>
           <p className="external-cases__label">제조사 공개 자료</p>

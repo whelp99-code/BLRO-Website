@@ -16,13 +16,21 @@ describe("BLRO motion homepage", () => {
     expect(screen.queryByText("제품 공급과 전환 검증을 한 경로로 맡깁니다.")).not.toBeInTheDocument()
     expect(screen.queryByText(/TODO/u)).not.toBeInTheDocument()
     expect(screen.getByText("주식회사 베를로")).toBeVisible()
-    expect(screen.getByRole("heading", { level: 2, name: "역할을 고릅니다." })).toBeVisible()
+    expect(screen.getByRole("heading", { level: 2, name: "어떤 일로 오셨나요?" })).toBeVisible()
     expect(screen.getByText("기업 고객")).toBeVisible()
     expect(screen.getByText("국내 파트너")).toBeVisible()
     expect(screen.getByText("기술 엔지니어")).toBeVisible()
     expect(screen.getByRole("img", { name: /도입, 전환, 구축, 운영, 기술지원/u })).toBeVisible()
-    expect(screen.queryByText("시큐아이")).not.toBeInTheDocument()
     expect(screen.queryByText(/24시간/u)).not.toBeInTheDocument()
+  })
+
+  it("shows the track record and the situation chooser before the datacenter scene", () => {
+    render(<Home />)
+    const order = screen.getAllByRole("heading", { level: 2 }).map((heading) => heading.id)
+
+    expect(order.indexOf("track-heading")).toBeLessThan(order.indexOf("tour-heading"))
+    expect(order.indexOf("situation-heading")).toBeLessThan(order.indexOf("tour-heading"))
+    expect(screen.getByRole("link", { name: "수행 실적 모두 보기" })).toHaveAttribute("href", "/projects")
   })
 
   it("connects each role action without merging the paths", () => {

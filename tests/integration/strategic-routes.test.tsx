@@ -4,6 +4,8 @@ import AiAutomationPage from "@/app/ai-automation/page"
 import BlroPage from "@/app/blro/page"
 import PartnerBusinessPage from "@/app/partner-business/page"
 import ProjectsPage from "@/app/projects/page"
+import { company } from "@/lib/site"
+import { TRACK_RECORDS } from "@/lib/track-records"
 
 describe("strategic public routes", () => {
   it.each([
@@ -17,21 +19,19 @@ describe("strategic public routes", () => {
     expect(markup).toMatch(/href="\/contact\?type=(customer-project|partner-collaboration)"/u)
   })
 
-  it("renders the company page as what BLRO does and does not do", () => {
+  it("renders the company page with verifiable company facts", () => {
     const markup = renderToStaticMarkup(<BlroPage />)
 
-    expect(markup).toContain("하는 일")
-    expect(markup).toContain("하지 않는 일")
-    expect(markup).not.toContain("DECISION FRAMEWORK")
+    expect(markup).toContain(company.registrationNumber)
+    expect(markup).toContain(company.address)
     expect(markup).toContain("customer-project")
   })
 
-  it("renders projects as a judgment process without customer names", () => {
+  it("renders every track record on the projects page", () => {
     const markup = renderToStaticMarkup(<ProjectsPage />)
 
-    expect(markup).toContain("고객명이 아닌")
-    expect(markup).toContain("01")
-    expect(markup).not.toContain("시큐아이")
+    for (const record of TRACK_RECORDS) expect(markup).toContain(record.customer.replaceAll("&", "&amp;"))
+    expect(markup.match(/track-list__period/gu)).toHaveLength(TRACK_RECORDS.length)
     expect(markup).toContain("customer-project")
   })
 })

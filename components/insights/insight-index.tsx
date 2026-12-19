@@ -5,7 +5,7 @@ import { useMemo, useState } from "react"
 import { Eyebrow, Heading, Text } from "@/components/content/typography"
 import { Container } from "@/components/layout/container"
 import { Section } from "@/components/layout/section"
-import { INSIGHT_CATEGORIES, isInCategory, type InsightCategory } from "@/lib/insight-categories"
+import { categoryOf, INSIGHT_CATEGORIES, isInCategory, type InsightCategory } from "@/lib/insight-categories"
 import { formatSolutionCopy, PROTECTED_INSIGHT_TITLE_PHRASES } from "@/lib/text-format"
 
 export type InsightIndexItem = {
@@ -35,10 +35,10 @@ export function InsightIndex({ insights }: InsightIndexProps) {
     <article className="insight-page insight-index">
       <Section aria-labelledby="insight-heading" className="insight-hero" spacing="generous">
         <Container>
-          <Eyebrow>공개된 실무 자료</Eyebrow>
+          <Eyebrow>실무 자료</Eyebrow>
           <Heading className="insight-hero__title" id="insight-heading" level={1}>결정을 앞당기는 실무 판단 자료</Heading>
           <Text className="insight-hero__lead" variant="lead">
-            제품 소개보다 먼저, 전환과 운영에서 확인해야 할 조건·질문·검증 방식을 공개합니다. 승인된 자료만 제공합니다.
+            서버 가상화, VDI, 백업, 보안을 도입하고 운영할 때 먼저 확인할 조건과 질문을 정리했습니다.
           </Text>
         </Container>
       </Section>
@@ -66,7 +66,7 @@ export function InsightIndex({ insights }: InsightIndexProps) {
                   <Link aria-label={`실무 인사이트: ${insight.meta.title}`} className="insight-index__link" href={`/insights/${insight.meta.slug}`}>
                     <span className="insight-index__number">{String(index + 1).padStart(2, "0")}</span>
                     <span className="insight-index__content">
-                      <span className="insight-index__meta">{insight.meta.publishedAt} · {insight.meta.tags.join(" · ")}</span>
+                      <span className="insight-index__meta">{categoryOf(insight.meta.tags)} <span aria-hidden="true">|</span> {insight.meta.publishedAt}</span>
                       <Heading level={2}>{formatSolutionCopy(insight.meta.title, PROTECTED_INSIGHT_TITLE_PHRASES)}</Heading>
                       <Text>{formatSolutionCopy(insight.meta.summary)}</Text>
                     </span>

@@ -16,7 +16,7 @@ const QUESTIONS = [
   "전환 중 멈출 수 있는 시간과 되돌릴 조건",
   "데이터 보호: 백업 주기, 보관 위치, 복구 담당",
   "랙, 전력, 냉각, 기존 네트워크 구분",
-  "국내 공급 조건과 BLRO 수행 범위",
+  "공급, 설치, 이전, 유지보수 가운데 맡기실 범위",
 ] as const
 
 export default function HciPage() {
@@ -30,7 +30,7 @@ export default function HciPage() {
             <p className="rd-lead">컴퓨트, 스토리지, 네트워크를 통합해 업무 시스템을 운영하는 인프라입니다. 현재 환경과 전환 조건을 기준으로 도입 범위를 함께 검토합니다.</p>
             <p className="rd-actions">
               <Link className="rd-btn rd-btn-primary" href="/contact?type=customer-project&role=customer&product=hci">도입·운영 상담하기</Link>
-              <a className="rd-btn rd-btn-ghost" href="#talk">상담에 보낼 내용</a>
+              <Link className="rd-btn rd-btn-ghost" href="/projects">HCI 수행 실적</Link>
             </p>
             <p>
               제품 사양과 지원 조건은{" "}
@@ -41,9 +41,9 @@ export default function HciPage() {
             </p>
           </div>
           <figure className="rd-panel">
-            <figcaption className="rd-kicker">검토용 분해도 · HCI 구성</figcaption>
+            <figcaption className="rd-kicker">HCI 구성</figcaption>
             <ExplainSteps group="hci-layers" steps={HCI_LAYERS} />
-            <p className="rd-caption">구성별 검토 항목입니다. 실제 구성과 지원 조건은 제품 버전과 도입 범위에 따라 확인합니다.</p>
+            <p className="rd-caption">실제 구성은 업무 시스템과 제품 버전에 맞춰 정합니다.</p>
           </figure>
         </div>
       </section>
@@ -68,9 +68,9 @@ export default function HciPage() {
           </div>
           <div data-reveal>
             <h2>관련 제품</h2>
-            <p>aSV는 가상화 계층으로, HCI와 함께 검토할 수 있습니다. Sangfor SCP는 관리할 자원과 운영 담당을 위한 플랫폼이며 HCI 관리 화면과는 따로 검토합니다. aDesk VDI는 사용자와 단말의 업무 화면이고, aStor는 별도 스토리지 구성입니다.</p>
-            <h2>적용 한계</h2>
-            <p>포트, 호환성과 기능은 제품 버전의 공식 문서로 확인합니다. 외부 방화벽·스위치, 서버 접근 제어, 관제와 SLA는 별도 검토 항목입니다. 공급·구축·지원에 포함되는 범위는 상담에서 확인합니다.</p>
+            <p>aSV는 가상화 계층으로, HCI와 함께 검토할 수 있습니다. Sangfor SCP는 관리할 자원과 운영 담당을 위한 플랫폼이며 HCI 관리 화면과는 따로 검토합니다. aDesk VDI는 업무용 PC 환경을 서버에서 제공하는 제품이고, aStor는 별도 스토리지 구성입니다.</p>
+            <h2>함께 확인할 점</h2>
+            <p>포트, 호환성과 기능은 제품 버전의 공식 문서로 확인합니다. 외부 방화벽·스위치, 서버 접근 제어, 관제와 SLA는 별도 검토 항목입니다.</p>
           </div>
         </div>
       </section>
@@ -86,7 +86,7 @@ export default function HciPage() {
           <div>
             <div className="rd-panel" data-reveal id="talk">
               <strong>상담에 같이 보낼 것</strong>
-              <p>관심 제품은 HCI입니다. 고객은 상황과 현재 환경을, 엔지니어는 버전과 증상을, 파트너는 이미 합의된 범위를 적습니다.</p>
+              <p>서버 대수, 쓰고 있는 가상화 제품, 주요 업무 시스템을 알려 주세요.</p>
               <Link className="rd-btn rd-btn-primary" href="/contact?type=customer-project&role=customer&product=hci">도입·운영 상담하기</Link>
             </div>
           </div>

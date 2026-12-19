@@ -117,9 +117,9 @@ export function SolutionDetail({ insights, solution }: SolutionDetailProps) {
 
       <Section aria-labelledby="related-insight-heading" className="solution-detail__evidence" spacing="generous">
         <Container>
-          <Eyebrow>공개된 근거</Eyebrow>
+          <Eyebrow>함께 볼 자료</Eyebrow>
           <Heading id="related-insight-heading" level={2}>관련 실무 인사이트</Heading>
-          <Text>공개 승인된 판단 자료만 연결합니다. 프로젝트 사례는 공개 승인 전까지 노출하지 않습니다.</Text>
+          <Text>도입 전에 함께 읽으면 좋은 글입니다.</Text>
           <div className="solution-related__list">
             {insights.map((insight) => (
               <Link

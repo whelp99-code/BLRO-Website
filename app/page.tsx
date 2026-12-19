@@ -2,14 +2,15 @@ import Link from "next/link"
 import { TrackableLink } from "@/components/analytics/trackable-link"
 import { LifecycleFigure } from "@/components/redesign/lifecycle-figure"
 import { HciStage } from "@/components/redesign/hci-stage"
-import { SecurityFlow } from "@/components/redesign/security-flow"
+import { TrackSummary } from "@/components/marketing/track-summary"
 import { SecurityStage } from "@/components/redesign/security-stage"
 import { DatacenterTour } from "@/components/tour/datacenter-tour"
 import { SECURITY_LAYERS } from "@/lib/security-layers"
 import { SituationChooser } from "@/components/redesign/situation-chooser"
 import { HCI_LAYERS } from "@/lib/hci-layers"
+import { company } from "@/lib/site"
 
-export const HOME_HEADING = "기업 IT의 도입, 전환, 구축, 운영, 기술 지원을 역할에 맞게 연결합니다."
+export const HOME_HEADING = "서버 가상화와 VDI, 보안 인프라를 구축하고 운영까지 지원합니다."
 
 export default function Home() {
   return (
@@ -17,7 +18,7 @@ export default function Home() {
       <section aria-labelledby="home-heading" className="rd-hero life-scroll home-hero">
         <div className="rd-wrap rd-hero-grid">
           <div>
-            <p className="rd-kicker">주식회사 베를로</p>
+            <p className="rd-kicker"><span>{company.name}</span> · <span>{company.partnership}</span></p>
             <h1 className="blro-heading blro-heading--display" id="home-heading">
               {HOME_HEADING}
             </h1>
@@ -42,14 +43,16 @@ export default function Home() {
               </Link>
             </div>
             <p>
-              서버 교체, 저장 증설, 업무 데스크톱, 경계 보안처럼 지금 필요한 일에서 시작하세요. 제품이 정해지지 않아도 도입부터 운영 인수, 기술 지원까지 필요한 범위를 함께 정리합니다.
+              건설, 제조, 의료, 미디어, 교육 현장의 인프라를 설계하고 설치한 뒤 유지보수까지 이어 갑니다. 제품은 함께 정해도 됩니다.
             </p>
           </div>
           <LifecycleFigure />
         </div>
       </section>
 
-      <DatacenterTour />
+      <TrackSummary />
+
+      <SituationChooser />
 
       <section aria-labelledby="stage-heading" className="rd-chapter hci-stage-section">
         <div className="rd-wrap">
@@ -62,31 +65,27 @@ export default function Home() {
         </div>
       </section>
 
+      <DatacenterTour />
+
       <section aria-labelledby="security-heading" className="rd-chapter hci-stage-section">
         <div className="rd-wrap">
           <h2 id="security-heading">보안은 접근 흐름으로 봅니다.</h2>
           <p>사용자와 장치가 애플리케이션에 닿기까지 어디서 정하고, 보고, 막고, 확인하는지를 층별로 보여 드립니다.</p>
-          <h3 className="sf-heading" id="flow-heading">방화벽, IDS, IPS는 무엇이 다를까요?</h3>
-          <p>같은 통신을 세 장치에 보내 보면 허용, 경보, 차단이 어디서 갈리는지 볼 수 있습니다.</p>
-          <SecurityFlow />
-          <h3 className="sf-heading">접근 흐름의 층</h3>
           <SecurityStage layers={SECURITY_LAYERS} />
           <p className="rd-actions">
-            <Link className="rd-btn rd-btn-primary" href="/solutions/network-security">네트워크와 보안 상세</Link>
+            <Link className="rd-btn rd-btn-primary" href="/solutions/network-security">방화벽·IDS·IPS 차이 보기</Link>
           </p>
         </div>
       </section>
 
-      <SituationChooser />
-
       <section aria-labelledby="roles-heading" className="rd-band">
         <div className="rd-wrap">
-          <h2 id="roles-heading">역할을 고릅니다.</h2>
+          <h2 id="roles-heading">어떤 일로 오셨나요?</h2>
           <div className="rd-roles">
             <article className="rd-role customer" data-reveal>
               <p className="rd-who">기업 고객</p>
               <h3>도입·운영 상담하기</h3>
-              <p>서버 교체, 저장, 업무 데스크톱, 경계 보안 등 현재 상황에서 시작합니다. 제품이 정해지지 않아도 필요한 도입·운영 범위를 상담할 수 있습니다.</p>
+              <p>서버 교체, 스토리지 증설, VDI, 보안까지 지금 필요한 일을 알려 주세요. 제품을 정하지 않으셔도 됩니다.</p>
               <Link className="rd-btn rd-btn-primary" href="/customer">고객 안내 보기</Link>
             </article>
             <article className="rd-role partner" data-reveal data-stagger="1">
@@ -129,14 +128,14 @@ export default function Home() {
                 <span className="rd-idx">03</span>
                 <div>
                   <strong>도입 범위 합의</strong>
-                  <span>국내 공급 조건과 BLRO 수행 범위를 상담에서 정리</span>
+                  <span>공급, 설치, 이전, 유지보수 가운데 맡기실 범위</span>
                 </div>
               </li>
             </ol>
           </div>
           <aside className="home-close__aside" data-reveal>
             <h3>함께 확인하는 제품</h3>
-            <svg aria-label="HCI와 함께 확인하는 제품: aSV 가상화 계층, Sangfor SCP 자원 관리와 운영 담당, aDesk VDI 사용자와 단말의 업무 화면, aStor 별도 스토리지 구성" className="home-relations" role="img" viewBox="0 0 360 260">
+            <svg aria-label="HCI와 함께 확인하는 제품: aSV 가상화 계층, Sangfor SCP 자원 관리와 운영 담당, aDesk VDI 업무용 PC 환경, aStor 별도 스토리지 구성" className="home-relations" role="img" viewBox="0 0 360 260">
               <g className="hr-lines">
                 <path d="M150 100 L88 68" />
                 <path d="M210 100 L272 68" />
@@ -148,7 +147,7 @@ export default function Home() {
               {[
                 ["aSV", "가상화 계층", 4, 12],
                 ["Sangfor SCP", "자원 관리와 운영 담당", 188, 12],
-                ["aDesk VDI", "사용자·단말의 업무 화면", 4, 188],
+                ["aDesk VDI", "업무용 PC 환경", 4, 188],
                 ["aStor", "별도 스토리지 구성", 188, 188],
               ].map(([name, role, x, y]) => (
                 <g key={String(name)}>
@@ -158,7 +157,7 @@ export default function Home() {
                 </g>
               ))}
             </svg>
-            <p>각 제품과의 경계와 적용 한계는 HCI 상세에 적어 두었습니다.</p>
+            <p>각 제품이 맡는 역할은 HCI 상세에서 확인하세요.</p>
             <p className="rd-actions">
               <Link className="rd-btn rd-btn-primary" href="/solutions/hci">HCI 상세</Link>
               <Link className="rd-btn rd-btn-ghost" href="/contact?type=customer-project&role=customer&product=hci">HCI 상담 요청</Link>

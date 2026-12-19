@@ -21,7 +21,7 @@ export function SolutionIndex({ solutions }: SolutionIndexProps) {
     <div className="solution-page">
       <Section aria-labelledby="solutions-heading" className="solution-hero" spacing="generous">
         <Container>
-          <Eyebrow>솔루션 · 공개된 범위</Eyebrow>
+          <Eyebrow>솔루션</Eyebrow>
           <Heading className="solution-hero__title" id="solutions-heading" level={1}>
             운영 조건에서 시작하는 <span className="blro-nowrap">다섯 가지 솔루션</span>
           </Heading>

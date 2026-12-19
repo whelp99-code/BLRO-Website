@@ -2,8 +2,8 @@ import Link from "next/link"
 
 const SITUATIONS = [
   { title: "서버를 새로 구성하거나 교체", note: "Sangfor HCI, aSV, GIGABYTE·KAYTUS 서버", href: "/customer#situation-server" },
-  { title: "저장과 증설 검토", note: "aStor 등 응답, 용량, 보호 요구", href: "/customer#situation-storage" },
-  { title: "업무 화면, 경계, 관리자 접근", note: "데스크톱, 방화벽, 서버 접근 제어", href: "/customer#situation-workspace" },
+  { title: "스토리지 증설", note: "aStor 등 속도, 용량, 백업 요구", href: "/customer#situation-storage" },
+  { title: "VDI와 보안", note: "업무용 PC 환경, 방화벽, 서버 접근 제어", href: "/customer#situation-workspace" },
 ] as const
 
 export function SituationChooser() {

@@ -1,6 +1,6 @@
 import { fireEvent, render, screen, within } from "@testing-library/react"
 import { describe, expect, it } from "vitest"
-import Home from "@/app/page"
+import SolutionPage from "@/app/solutions/[slug]/page"
 import { SecurityFlow } from "@/components/redesign/security-flow"
 
 describe("SecurityFlow 장면", () => {
@@ -40,10 +40,10 @@ describe("SecurityFlow 장면", () => {
     expect(screen.getByText("결과: 서버에 도착하지 못합니다.")).toBeVisible()
   })
 
-  it("홈의 보안 섹션에 들어 있다", () => {
-    render(<Home />)
+  it("네트워크와 보안 상세 페이지에 들어 있다", async () => {
+    render(await SolutionPage({ params: Promise.resolve({ slug: "network-security" }) }))
 
-    expect(screen.getByRole("heading", { level: 3, name: "방화벽, IDS, IPS는 무엇이 다를까요?" })).toBeVisible()
-    expect(within(screen.getByRole("region", { name: "보안은 접근 흐름으로 봅니다." })).getByRole("img", { name: /방화벽 구성/u })).toBeInTheDocument()
+    expect(screen.getByRole("heading", { level: 2, name: "방화벽, IDS, IPS는 무엇이 다를까요?" })).toBeVisible()
+    expect(within(screen.getByRole("region", { name: "보안 구성 보기" })).getByRole("img", { name: /방화벽 구성/u })).toBeInTheDocument()
   })
 })

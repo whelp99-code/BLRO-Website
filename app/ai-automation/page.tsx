@@ -3,7 +3,7 @@ import { StrategicPage } from "@/components/marketing/strategic-page"
 import { canonicalMetadata } from "@/lib/site"
 
 export const metadata: Metadata = {
-  title: "AI & Automation",
+  title: "AI와 자동화",
   description: "BLRO는 인프라·보안 운영에서 반복 업무를 통제 가능한 AI와 자동화 흐름으로 설계합니다.",
   ...canonicalMetadata("/ai-automation"),
 }

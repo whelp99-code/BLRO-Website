@@ -58,7 +58,7 @@ export default function DiagnosticSamplePage() {
             <span className="diagnostic-sample__title-line">진단 문서입니다.</span>
           </Heading>
           <Text variant="lead">전환 진단 후에는 무엇을 먼저 검증하고, 무엇을 보류하며, 어떤 조건에서 중단할지를 한 문서로 정리합니다.</Text>
-          <p className="diagnostic-sample__notice"><strong>공개용 예시:</strong> 아래 내용은 특정 고객의 환경·성과가 아닌 가상 시나리오입니다. 실제 결과는 고객 환경의 증거와 담당자 합의를 바탕으로 달라집니다.</p>
+          <p className="diagnostic-sample__notice"><strong>예시:</strong> 아래 내용은 특정 고객의 환경·성과가 아닌 가상 시나리오입니다. 실제 결과는 고객 환경의 증거와 담당자 합의를 바탕으로 달라집니다.</p>
         </Container>
       </Section>
 

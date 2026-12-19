@@ -12,7 +12,6 @@ type TourOptions = {
   readonly canvas: HTMLCanvasElement
   readonly labelHost: HTMLElement
   readonly hotspotEls: readonly HTMLElement[]
-  readonly onZone: (index: number) => void
 }
 
 const SPACING = 26
@@ -48,7 +47,7 @@ const HOTSPOTS: readonly (readonly [number, number, number][])[] = [
 ]
 
 export async function mountTour(options: TourOptions): Promise<TourHandle | null> {
-  const { canvas, hotspotEls, labelHost, onZone } = options
+  const { canvas, hotspotEls, labelHost } = options
   const THREE = await loadThree()
   let renderer: InstanceType<typeof THREE.WebGLRenderer>
   try {
@@ -339,10 +338,7 @@ export async function mountTour(options: TourOptions): Promise<TourHandle | null
     camera.position.set(tmpPos.x + pointerX * 1.4, tmpPos.y - pointerY * 0.8, tmpPos.z)
     camera.lookAt(tmpTarget)
     const nextZone = Math.round(u)
-    if (nextZone !== zoneIndex) {
-      zoneIndex = nextZone
-      onZone(zoneIndex)
-    }
+    zoneIndex = nextZone
   }
 
   const projected = new THREE.Vector3()

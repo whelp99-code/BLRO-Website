@@ -3,7 +3,7 @@ import { StrategicPage } from "@/components/marketing/strategic-page"
 import { canonicalMetadata } from "@/lib/site"
 
 export const metadata: Metadata = {
-  title: "Partner Business",
+  title: "파트너 사업",
   description: "BLRO는 국내 파트너와 글로벌 벤더의 공동 제안, 기술 검증, 수행 인수를 실행 가능한 역할 구조로 연결합니다.",
   ...canonicalMetadata("/partner-business"),
 }

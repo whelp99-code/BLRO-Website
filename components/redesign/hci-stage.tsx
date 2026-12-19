@@ -145,7 +145,7 @@ export function HciStage({ layers }: HciStageProps) {
             </ul>
           </div>
         ) : null}
-        <p className="hci-stage__note">구성 예시입니다. 실제 서버 대수와 구성은 상담에서 확인합니다.</p>
+        <p className="hci-stage__note">구성 예시입니다. 실제 서버 대수와 구성은 업무 시스템에 맞춰 정합니다.</p>
       </div>
     </div>
   )

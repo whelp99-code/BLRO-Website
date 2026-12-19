@@ -1,6 +1,7 @@
 import type { Metadata } from "next"
 import { InsightIndex, type InsightIndexItem } from "@/components/insights/insight-index"
 import { getPublicContent } from "@/lib/content"
+import { featuredRank } from "@/lib/insight-categories"
 import { canonicalMetadata } from "@/lib/site"
 
 export const metadata: Metadata = {
@@ -19,7 +20,7 @@ export default async function InsightsPage() {
       publishedAt: insight.meta.publishedAt ?? "",
       tags: insight.meta.tags,
     },
-  })) satisfies readonly InsightIndexItem[]
+  })).toSorted((left, right) => featuredRank(left.meta.slug) - featuredRank(right.meta.slug)) satisfies readonly InsightIndexItem[]
 
   return <InsightIndex insights={insights} />
 }

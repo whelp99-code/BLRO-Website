@@ -1026,10 +1026,9 @@ html.js-io:not(.js-timeline) .life-progress.is-drawn {
   display: block;
 }
 
-.tour__sticky {
-  position: sticky;
-  top: 72px;
-  height: calc(100vh - 72px);
+.tour__stage {
+  position: relative;
+  height: min(calc(100vh - 72px), 680px);
   overflow: hidden;
   border-block: 1px solid var(--line);
   background: var(--paper);

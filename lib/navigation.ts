@@ -23,7 +23,7 @@ export type LocaleCounterpart = {
 
 const solutionChildren = [
   { href: "/solutions/hci", label: "HCI", description: "통합 인프라 검토 출발점" },
-  { href: "/solutions/vdi-digital-workspace", label: "VDI", description: "업무 화면과 디지털 워크스페이스" },
+  { href: "/solutions/vdi-digital-workspace", label: "VDI", description: "업무용 PC 환경과 원격 근무" },
   { href: "/solutions/network-security", label: "네트워크·보안", description: "접근과 연결" },
   { href: "/solutions/backup-disaster-recovery", label: "백업·DR", description: "복구 가능성" },
   { href: "/solutions/sase-global-connectivity", label: "SASE", description: "분산 조직의 연결" },
@@ -34,7 +34,7 @@ export const primaryNavigation = [
   { href: "/partner", label: "국내 파트너", children: [] },
   { href: "/engineer", label: "기술 엔지니어", children: [] },
   { href: "/solutions", label: "솔루션", children: solutionChildren },
-  { href: "/projects", label: "판단 과정", children: [] },
+  { href: "/projects", label: "수행 실적", children: [] },
   { href: "/contact", label: "상담", children: [] },
 ] as const satisfies readonly NavigationItem[]
 
@@ -85,7 +85,7 @@ const routeLabels = new Map<string, string>([
   ["/engineer", "기술 엔지니어"],
   ["/ai-automation", "AI & Automation"],
   ["/partner-business", "Partner Business"],
-  ["/projects", "판단 과정"],
+  ["/projects", "수행 실적"],
   ["/insights", "Insights"],
   ["/contact", "Contact"],
   ["/privacy", "개인정보 처리방침"],
