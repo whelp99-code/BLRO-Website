@@ -4,7 +4,7 @@ const nextConfig = {
   output: "export",
   reactStrictMode: true,
   poweredByHeader: false,
-  // 첫 방문자가 대부분이라 스타일을 문서에 넣어 왕복을 줄인다(압축 시 약 15KB).
+  // 외부 스타일을 기다리느라 첫 화면이 늦게 그려지는 일을 막는다. 대신 문서가 압축 기준 약 45KB 커진다.
   experimental: { inlineCss: true },
   turbopack: {
     root: process.cwd(),
