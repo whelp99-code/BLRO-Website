@@ -66,8 +66,10 @@ export function SolutionIndex({ solutions }: SolutionIndexProps) {
           <Eyebrow>현재 상태에서 시작</Eyebrow>
           <Heading id="solution-next-heading" level={2}>아직 제품을 정하지 않아도 괜찮습니다.</Heading>
           <Text variant="inverse">현재 환경과 목표에서 시작해 필요한 검토 영역과 다음 증거를 정리합니다.</Text>
-          <Link className="solution-next__link" href="/solutions/hci">HCI 상세 보기 <span aria-hidden="true">↗</span></Link>
-          <Link className="solution-next__link" href="/contact?type=customer-project&role=customer">도입·운영 상담하기 <span aria-hidden="true">↗</span></Link>
+          <div className="solution-next__actions">
+            <Link className="solution-next__link" href="/solutions/hci">HCI 상세 보기 <span aria-hidden="true">↗</span></Link>
+            <Link className="solution-next__link" href="/contact?type=customer-project&role=customer">도입·운영 상담하기 <span aria-hidden="true">↗</span></Link>
+          </div>
         </Container>
       </Section>
     </div>

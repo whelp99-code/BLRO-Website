@@ -346,6 +346,8 @@ export async function mountTour(options: TourOptions): Promise<TourHandle | null
     const spots = HOTSPOTS[zoneIndex] ?? []
     const width = canvas.clientWidth
     const height = canvas.clientHeight
+    // 투어가 펼쳐지기 전에는 폭이 0이라 이름표가 모두 왼쪽 위에 겹친다.
+    if (width === 0 || height === 0) return
     hotspotEls.forEach((el, i) => {
       const spot = spots[i]
       if (spot === undefined) {

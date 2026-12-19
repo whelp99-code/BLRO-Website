@@ -684,6 +684,12 @@ html.js-io:not(.js-timeline) .life-progress.is-drawn {
 }
 
 /* ---- HCI 구성 도식 (절제된 편집 스타일) ---- */
+p + .hci-stage,
+p + .sf,
+p + .rd-btn {
+  margin-top: 1rem;
+}
+
 .hci-stage {
   display: grid;
   gap: 1.25rem;
