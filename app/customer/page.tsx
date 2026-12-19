@@ -16,7 +16,7 @@ const JOURNEY = [
   { name: "검토 대상", summary: "관련 제품 또는 제품 미정", points: ["서버 상황에서는 Sangfor HCI, aSV, GIGABYTE 서버, KAYTUS 서버를 함께 검토합니다.", "정해 둔 제품이 없으면 맞는 후보를 제안합니다."] },
   { name: "전환 제약", summary: "데이터 보호, 중단 가능 시간", points: ["현재 환경, 옮길 데이터, 멈출 수 있는 시간을 확인합니다.", "제품 공급만 필요하시면 이 단계는 건너뜁니다."] },
   { name: "구축과 인수", summary: "설치, 이전, 시험, 검수", points: ["현장에 설치하고 업무 시스템을 옮깁니다.", "시험 결과를 확인한 뒤 운영 담당자에게 넘깁니다."] },
-  { name: "운영 지원", summary: "담당, 연락, 기술 지원 경로", points: ["정기점검, 라이선스 갱신, 장애 원인 확인을 이어서 맡습니다.", "점검 주기와 연락 방법은 계약할 때 함께 정합니다."] },
+  { name: "운영 지원", summary: "담당, 연락, 기술 지원 경로", points: ["정기점검, 라이선스 관리, 장애 원인 확인을 이어서 맡습니다.", "점검 주기와 연락 방법은 계약할 때 함께 정합니다."] },
 ] as const
 
 const SITUATION_IDS = ["situation-server", "situation-storage", "situation-workspace"] as const
@@ -89,7 +89,7 @@ export default function CustomerPage() {
         <div className="rd-wrap rd-split">
           <div data-reveal>
             <h2>운영 지원</h2>
-            <p>정기점검과 라이선스 갱신, 장애 원인 확인을 이어서 맡습니다. 점검 주기와 장애 연락 방법은 계약할 때 정합니다.</p>
+            <p>정기점검과 라이선스 관리, 장애 원인 확인을 이어서 맡습니다. 점검 주기와 장애 연락 방법은 계약할 때 정합니다.</p>
             <p>구축을 마치면 구성, 계정 담당, 백업과 복구 담당, 남은 과제를 문서로 드립니다.</p>
           </div>
           <div className="rd-slot" data-reveal id="consult">
