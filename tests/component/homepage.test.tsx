@@ -24,12 +24,12 @@ describe("BLRO motion homepage", () => {
     expect(screen.queryByText(/24시간/u)).not.toBeInTheDocument()
   })
 
-  it("shows the track record and the situation chooser before the datacenter scene", () => {
+  it("shows the track record and the situation chooser before the decision scenes", () => {
     render(<Home />)
     const order = screen.getAllByRole("heading", { level: 2 }).map((heading) => heading.id)
 
-    expect(order.indexOf("track-heading")).toBeLessThan(order.indexOf("tour-heading"))
-    expect(order.indexOf("situation-heading")).toBeLessThan(order.indexOf("tour-heading"))
+    expect(order.indexOf("track-heading")).toBeLessThan(order.indexOf("compare-heading"))
+    expect(order.indexOf("situation-heading")).toBeLessThan(order.indexOf("compare-heading"))
     expect(screen.getByRole("link", { name: "수행 실적 모두 보기" })).toHaveAttribute("href", "/projects")
   })
 

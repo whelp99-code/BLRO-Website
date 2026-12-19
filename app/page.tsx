@@ -1,14 +1,13 @@
 import Link from "next/link"
 import { TrackableLink } from "@/components/analytics/trackable-link"
+import { BeforeAfter } from "@/components/decisions/before-after"
+import { EnvironmentPicker } from "@/components/decisions/environment-picker"
+import { IncidentPaths } from "@/components/decisions/incident-paths"
 import { LifecycleFigure } from "@/components/redesign/lifecycle-figure"
-import { HciStage } from "@/components/redesign/hci-stage"
 import { TrackSummary } from "@/components/marketing/track-summary"
-import { SecurityStage } from "@/components/redesign/security-stage"
-import { DatacenterTour } from "@/components/tour/datacenter-tour"
-import { SECURITY_LAYERS } from "@/lib/security-layers"
 import { SituationChooser } from "@/components/redesign/situation-chooser"
-import { HCI_LAYERS } from "@/lib/hci-layers"
 import { company } from "@/lib/company"
+import "./decisions.css"
 
 export const HOME_HEADING = "서버 가상화와 VDI, 보안 인프라를 구축하고 운영까지 지원합니다."
 
@@ -54,27 +53,28 @@ export default function Home() {
 
       <SituationChooser />
 
-      <section aria-labelledby="stage-heading" className="rd-chapter hci-stage-section">
+      <section aria-labelledby="compare-heading" className="rd-chapter dc">
         <div className="rd-wrap">
-          <h2 id="stage-heading">HCI는 네 개 층으로 구성됩니다.</h2>
-          <p>층을 눌러 보세요. 각 층에서 확인할 내용을 보여 드립니다.</p>
-          <HciStage layers={HCI_LAYERS} />
-          <p className="rd-actions">
-            <Link className="rd-btn rd-btn-primary" href="/solutions/hci">HCI 상세 보기</Link>
-          </p>
+          <h2 id="compare-heading">같은 회사, 같은 장비입니다.<br />정해 두었는지만 다릅니다.</h2>
+          <p>가운데 선을 좌우로 밀어 비교해 보세요.</p>
+          <BeforeAfter />
         </div>
       </section>
 
-      <DatacenterTour />
-
-      <section aria-labelledby="security-heading" className="rd-chapter hci-stage-section">
+      <section aria-labelledby="incident-heading" className="rd-chapter dc dc--night">
         <div className="rd-wrap">
-          <h2 id="security-heading">보안은 접근 흐름으로 봅니다.</h2>
-          <p>사용자와 장치가 애플리케이션에 닿기까지 어디서 정하고, 보고, 막고, 확인하는지를 층별로 보여 드립니다.</p>
-          <SecurityStage layers={SECURITY_LAYERS} />
-          <p className="rd-actions">
-            <Link className="rd-btn rd-btn-primary" href="/solutions/network-security">방화벽·IDS·IPS 차이 보기</Link>
-          </p>
+          <h2 id="incident-heading">문제가 생긴 날,<br />정해 둔 회사는 다음 할 일을 압니다.</h2>
+          <p>상황을 골라 두 회사가 어디까지 가는지 비교해 보세요.</p>
+          <IncidentPaths />
+          <p className="dc-note">순서를 설명하기 위한 예시입니다. 실제 순서는 회사마다 함께 정합니다.</p>
+        </div>
+      </section>
+
+      <section aria-labelledby="environment-heading" className="rd-chapter dc">
+        <div className="rd-wrap">
+          <h2 id="environment-heading">지금 환경을 고르면,<br />정할 것이 정리됩니다.</h2>
+          <p>다섯 가지만 고르세요. 그림과 상담 목록이 바로 바뀝니다.</p>
+          <EnvironmentPicker />
         </div>
       </section>
 
