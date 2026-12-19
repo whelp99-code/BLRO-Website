@@ -7,7 +7,8 @@ import { InquiryForm } from "@/components/contact/inquiry-form"
 import { DEFAULT_CONTACT_ROLE, RoleChecklist, RoleChecklistView, RoleSwitch, RoleSwitchView } from "@/components/redesign/role-checklist"
 import { Container } from "@/components/layout/container"
 import { Section } from "@/components/layout/section"
-import { canonicalMetadata, company } from "@/lib/site"
+import { company } from "@/lib/company"
+import { canonicalMetadata } from "@/lib/site"
 
 export const metadata: Metadata = {
   title: "상담 문의",

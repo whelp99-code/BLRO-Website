@@ -8,7 +8,7 @@ import { DatacenterTour } from "@/components/tour/datacenter-tour"
 import { SECURITY_LAYERS } from "@/lib/security-layers"
 import { SituationChooser } from "@/components/redesign/situation-chooser"
 import { HCI_LAYERS } from "@/lib/hci-layers"
-import { company } from "@/lib/site"
+import { company } from "@/lib/company"
 
 export const HOME_HEADING = "서버 가상화와 VDI, 보안 인프라를 구축하고 운영까지 지원합니다."
 

@@ -5,7 +5,7 @@ import { useState } from "react"
 import { emitAnalyticsEvent } from "@/components/analytics/emit-analytics-event"
 import { submitInquiry, type InquiryTopic } from "@/lib/lead-api"
 import { PRIVACY_NOTICE_VERSION } from "@/lib/privacy-notice"
-import { company } from "@/lib/site"
+import { company } from "@/lib/company"
 import { resolveLeadApiUrl, resolveTurnstileSiteKey } from "@/lib/public-runtime"
 
 const endpoint = resolveLeadApiUrl(process.env["NEXT_PUBLIC_LEAD_API_URL"], process.env.NODE_ENV, process.env["NEXT_PUBLIC_SITE_URL"])

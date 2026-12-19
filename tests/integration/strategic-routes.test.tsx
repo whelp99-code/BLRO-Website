@@ -4,7 +4,7 @@ import AiAutomationPage from "@/app/ai-automation/page"
 import BlroPage from "@/app/blro/page"
 import PartnerBusinessPage from "@/app/partner-business/page"
 import ProjectsPage from "@/app/projects/page"
-import { company } from "@/lib/site"
+import { company } from "@/lib/company"
 import { TRACK_RECORDS } from "@/lib/track-records"
 
 describe("strategic public routes", () => {

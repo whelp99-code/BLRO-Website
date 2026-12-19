@@ -2,7 +2,8 @@ import type { Metadata } from "next"
 import Link from "next/link"
 import { ExplainSteps } from "@/components/redesign/explain-steps"
 import { TrackSummary } from "@/components/marketing/track-summary"
-import { canonicalMetadata, company } from "@/lib/site"
+import { company } from "@/lib/company"
+import { canonicalMetadata } from "@/lib/site"
 
 export const metadata: Metadata = {
   title: "기업 고객",

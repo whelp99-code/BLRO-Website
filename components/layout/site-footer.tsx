@@ -3,7 +3,7 @@
 import { usePathname } from "next/navigation"
 import { Container } from "@/components/layout/container"
 import { LocaleSwitch } from "@/components/layout/locale-switch"
-import { company } from "@/lib/site"
+import { company } from "@/lib/company"
 import {
   footerBusinessRoutes,
   footerInquiries,
