@@ -23,7 +23,7 @@ export default function ProjectsPage() {
       <section className="rd-hero">
         <div className="rd-wrap">
           <h1 className="blro-heading blro-heading--h1">{TRACK_YEAR}년 수행 실적</h1>
-          <p className="rd-lead">고객 {TRACK_CUSTOMERS.length}곳에서 {TRACK_DONE_COUNT}건을 마쳤고, {TRACK_ACTIVE_COUNT}건을 진행하고 있습니다.</p>
+          <p className="rd-lead">고객 {TRACK_CUSTOMERS.length}곳, 완료 {TRACK_DONE_COUNT}건, 진행 {TRACK_ACTIVE_COUNT}건</p>
           <p>협력사와 함께 수행한 프로젝트를 포함합니다.</p>
         </div>
       </section>
