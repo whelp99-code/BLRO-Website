@@ -7,6 +7,6 @@ export const company = {
   phone: "010-8896-1260",
   email: "jm.park@blro.co.kr",
   since: "2023년 8월",
-  partnership: "Sangfor 플래티넘 파트너",
+  partnership: "Sangfor 파트너",
   replyWithin: "영업일 1일 이내",
 } as const
